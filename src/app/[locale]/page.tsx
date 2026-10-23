@@ -1,4 +1,5 @@
 import { setRequestLocale } from 'next-intl/server';
+import type { Locale } from '@/i18n/routing';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -20,6 +21,7 @@ import Reviews from '@/components/Reviews';
 import MythsSection from '@/components/MythsSection';
 import FaqSection from '@/components/FaqSection';
 import SourcesSection from '@/components/SourcesSection';
+import TopicLinks from '@/components/TopicLinks';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
 
@@ -55,6 +57,7 @@ export default async function HomePage({
         <MythsSection />
         <FaqSection />
         <SourcesSection />
+        <TopicLinks locale={locale as Locale} />
         <MapEmbed />
       </main>
       <Footer />

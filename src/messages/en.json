@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Salinas y Arenales de San Pedro del Pinatar Regional Park (San Pedro del Pinatar) - Visitor Guide & Location",
-    "description": "Discover the Salinas y Arenales de San Pedro del Pinatar Regional Park, the iconic natural landmark in San Pedro del Pinatar, Murcia, Spain. View the location map, visiting details, nearby Mar Menor and Playa de la Llana, and travel tips."
+    "title": "Salinas de San Pedro del Pinatar: routes, flamingos & beaches",
+    "description": "Independent guide to the Salinas de San Pedro del Pinatar: how to get there, where to park, trails, birdwatching, beaches and where to eat nearby."
   },
   "header": {
     "brand": "Salinas y Arenales",
@@ -15,11 +15,14 @@
     "map": "Map",
     "backToHome": "Back to Home"
   },
+  "nav": {
+    "home": "Home"
+  },
   "hero": {
     "title": "Salinas y Arenales de San Pedro del Pinatar",
     "subtitle": "Natural Park · Murcia, Spain",
     "rating": "4.6",
-    "reviewCount": "12,499 reviews",
+    "reviewCount": "12,561 reviews",
     "type": "Natural Park",
     "openMaps": "View on Google Maps",
     "imageAlt": "Salinas y Arenales de San Pedro del Pinatar Regional Park - Main view in San Pedro del Pinatar, Spain"
@@ -91,47 +94,92 @@
       "rare": "Scarce",
       "absent": "Absent"
     },
-    "seasonLabels": ["Spr", "Sum", "Aut", "Win"],
+    "seasonLabels": [
+      "Spr",
+      "Sum",
+      "Aut",
+      "Win"
+    ],
     "species": [
       {
         "name": "Greater Flamingo",
         "nameLocal": "Phoenicopterus roseus",
-        "seasons": ["rare", "rare", "common", "common"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "Pied Avocet",
         "nameLocal": "Recurvirostra avosetta",
-        "seasons": ["common", "rare", "common", "rare"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "Black-winged Stilt",
         "nameLocal": "Himantopus himantopus",
-        "seasons": ["common", "common", "rare", "absent"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "Little Tern",
         "nameLocal": "Sternula albifrons",
-        "seasons": ["common", "common", "rare", "absent"]
+        "seasons": [
+          "common",
+          "common",
+          "rare",
+          "absent"
+        ]
       },
       {
         "name": "Little Egret",
         "nameLocal": "Egretta garzetta",
-        "seasons": ["common", "common", "common", "common"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "Black-headed Gull",
         "nameLocal": "Chroicocephalus ridibundus",
-        "seasons": ["common", "common", "common", "common"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "Osprey",
         "nameLocal": "Pandion haliaetus",
-        "seasons": ["rare", "absent", "common", "rare"]
+        "seasons": [
+          "rare",
+          "absent",
+          "common",
+          "rare"
+        ]
       },
       {
         "name": "Eurasian Oystercatcher",
         "nameLocal": "Haematopus ostralegus",
-        "seasons": ["common", "rare", "common", "rare"]
+        "seasons": [
+          "common",
+          "rare",
+          "common",
+          "rare"
+        ]
       }
     ],
     "tip": "Birdwatching tips: early morning and late afternoon are when birds are most active. Stay quiet, use binoculars or a telephoto lens, never feed or disturb the birds, and keep to the trails and hides."
@@ -161,9 +209,9 @@
         "content": "From the 19th century onward, salt production became industrialized and output grew sharply. Around the salt flats and fishing, San Pedro del Pinatar gradually grew from a fishing hamlet into a coastal town. Salineros (salt workers), fishermen, and sailors form the earliest social memory of the area."
       },
       {
-        "period": "1985",
+        "period": "1992",
         "title": "Birth of the Regional Park",
-        "content": "To protect this unique mosaic of salt pans, dunes, and wetlands, the Regional Government of Murcia designated the area a 'Regional Park' (Parque Regional) in 1985 — among the first protected areas in Spain centred on salt-marsh wetlands."
+        "content": "To protect this unique mosaic of salt pans, dunes, and wetlands, regional law in the early 1990s reclassified and designated the area as a Regional Park (Parque Regional) — among Spain's protected areas centred on salt-marsh wetlands."
       },
       {
         "period": "1994 – Present",
@@ -219,7 +267,7 @@
     "city": "City",
     "cityValue": "San Pedro del Pinatar, Murcia",
     "googleRating": "Google Rating",
-    "googleRatingValue": "4.6 (12,499)",
+    "googleRatingValue": "4.6 (12,561)",
     "address": "Address",
     "addressValue": "30740 San Pedro del Pinatar, Murcia, Spain",
     "plusCode": "Plus Code",
@@ -342,13 +390,6 @@
         "desc": "Runs along the coastal dunes to Playa de la Llana facing the Mediterranean. Walking on sand takes a bit more effort, but the views and sunsets are superb."
       },
       {
-        "name": "Cabezo de la Fuente Lookout",
-        "length": "about 1–2 km",
-        "time": "30–45 min",
-        "difficulty": "moderate",
-        "desc": "Climb the park's small hill for panoramic views over the salt pans, lagoons, and the Mar Menor. Some elevation gain; great for those who like heights."
-      },
-      {
         "name": "Windmill & Seafront Loop (Molino de Quintín)",
         "length": "about 4 km",
         "time": "1.5–2 hours",
@@ -409,47 +450,11 @@
     "showLess": "Show Less"
   },
   "reviews": {
-    "title": "Visitor Reviews",
+    "title": "Visitor rating",
     "declaration": "Visitor feedback can be viewed via Google Maps.",
     "moreReviews": "View more reviews on Google Maps",
-    "items": [
-      {
-        "name": "Carlos M.",
-        "rating": 5,
-        "date": "2026-03-15",
-        "text": "An absolutely spectacular natural park. The variety of birds you can observe here is incredible. A must-visit if you're in the Murcia region."
-      },
-      {
-        "name": "Laura G.",
-        "rating": 5,
-        "date": "2026-02-28",
-        "text": "Beautiful place for a peaceful walk. The combination of salt flats, sea, and dunes is unique. Perfect for photography enthusiasts."
-      },
-      {
-        "name": "Antonio R.",
-        "rating": 5,
-        "date": "2026-04-05",
-        "text": "One of the best natural parks in the Region of Murcia. The interpretive panels are very informative, and the trails are well maintained."
-      },
-      {
-        "name": "Maria S.",
-        "rating": 4,
-        "date": "2026-01-20",
-        "text": "Great place for birdwatching. We saw flamingos, avocets, and many other species. Go early in the morning for the best experience."
-      },
-      {
-        "name": "David L.",
-        "rating": 5,
-        "date": "2025-12-10",
-        "text": "A hidden gem in San Pedro del Pinatar. The sunset views from the northern part of the park are breathtaking. Free entrance is a plus."
-      },
-      {
-        "name": "Elena F.",
-        "rating": 5,
-        "date": "2025-11-25",
-        "text": "Perfect for a family outing. The kids enjoyed the interpretive center and looking at the birds through the binoculars. Very educational."
-      }
-    ]
+    "items": [],
+    "count": "12,561"
   },
   "mapSection": {
     "title": "Map Location",
@@ -664,5 +669,9 @@
   "officialManagement": {
     "title": "About Salinas y Arenales",
     "text": "The Salinas y Arenales de San Pedro del Pinatar Regional Park is a protected natural area in the Region of Murcia, Spain. The park is managed by the Regional Government of Murcia in collaboration with the San Pedro del Pinatar Town Council for conservation and public use."
+  },
+  "home": {
+    "topicLinksTitle": "Guides & themed pages",
+    "topicLinksSubtitle": "Practical information to plan your visit: how to get there, parking, flamingos, trails, beaches, where to eat and itineraries."
   }
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "圣佩德罗德尔皮纳塔尔盐田与沙滩 (San Pedro del Pinatar) - 游客指南与位置",
-    "description": "探索圣佩德罗德尔皮纳塔尔盐田与沙滩区域公园——位于西班牙穆尔西亚圣佩德罗德尔皮纳塔尔的标志性自然景点。查看位置地图、游览信息、周边景点（梅诺尔海、拉利亚纳海滩）及旅行建议。"
+    "title": "圣佩德罗德尔皮纳塔尔盐田：步道、火烈鸟与海滩",
+    "description": "圣佩德罗德尔皮纳塔尔盐田独立旅游指南：如何到达、停车、步道、观鸟、海滩与周边美食。"
   },
   "header": {
     "brand": "盐田与沙滩",
@@ -15,11 +15,14 @@
     "map": "地图",
     "backToHome": "返回首页"
   },
+  "nav": {
+    "home": "首页"
+  },
   "hero": {
     "title": "圣佩德罗德尔皮纳塔尔盐田与沙滩",
     "subtitle": "自然公园 · 穆尔西亚，西班牙",
     "rating": "4.6",
-    "reviewCount": "12,499 条评价",
+    "reviewCount": "12,561 条评价",
     "type": "自然公园",
     "openMaps": "在Google地图上查看位置",
     "imageAlt": "圣佩德罗德尔皮纳塔尔盐田与沙滩区域公园 - 位于西班牙圣佩德罗德尔皮纳塔尔的主景"
@@ -91,47 +94,92 @@
       "rare": "较少见",
       "absent": "不出现"
     },
-    "seasonLabels": ["春", "夏", "秋", "冬"],
+    "seasonLabels": [
+      "春",
+      "夏",
+      "秋",
+      "冬"
+    ],
     "species": [
       {
         "name": "大火烈鸟",
         "nameLocal": "Greater Flamingo · Phoenicopterus roseus",
-        "seasons": ["rare", "rare", "common", "common"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "反嘴鹬",
         "nameLocal": "Pied Avocet · Recurvirostra avosetta",
-        "seasons": ["common", "rare", "common", "rare"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "黑翅长脚鹬",
         "nameLocal": "Black-winged Stilt · Himantopus himantopus",
-        "seasons": ["common", "common", "rare", "absent"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "小燕鸥",
         "nameLocal": "Little Tern · Sternula albifrons",
-        "seasons": ["common", "common", "rare", "absent"]
+        "seasons": [
+          "common",
+          "common",
+          "rare",
+          "absent"
+        ]
       },
       {
         "name": "白鹭",
         "nameLocal": "Little Egret · Egretta garzetta",
-        "seasons": ["common", "common", "common", "common"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "红嘴鸥",
         "nameLocal": "Black-headed Gull · Chroicocephalus ridibundus",
-        "seasons": ["common", "common", "common", "common"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "鹗（鱼鹰）",
         "nameLocal": "Osprey · Pandion haliaetus",
-        "seasons": ["rare", "absent", "common", "rare"]
+        "seasons": [
+          "rare",
+          "absent",
+          "common",
+          "rare"
+        ]
       },
       {
         "name": "蛎鹬",
         "nameLocal": "Eurasian Oystercatcher · Haematopus ostralegus",
-        "seasons": ["common", "rare", "common", "rare"]
+        "seasons": [
+          "common",
+          "rare",
+          "common",
+          "rare"
+        ]
       }
     ],
     "tip": "观鸟提示：清晨与傍晚是鸟类最活跃的时段。请保持安静，使用双筒望远镜或长焦镜头，不要投喂、驱赶或惊扰鸟类，并留在步道与观鸟隐蔽所内。"
@@ -161,9 +209,9 @@
         "content": "19 世纪起，盐田进入工业化生产阶段，产量大幅提升。围绕盐业与渔业，圣佩德罗德尔皮纳塔尔从一个小渔村逐渐成长为海岸城镇，盐工、渔民与水手构成了这里最早的社会记忆。"
       },
       {
-        "period": "1985 年",
+        "period": "1992 年",
         "title": "区域公园的诞生",
-        "content": "为保护这片独特的盐田、沙丘与湿地生态系统，穆尔西亚大区政府于 1985 年将其正式设立为「区域公园」（Parque Regional），是西班牙最早一批以盐沼湿地为核心的自然保护区之一。"
+        "content": "为保护这片独特的盐田、沙丘与湿地生态系统，自治区法规于 20 世纪 90 年代初将其重新划定并正式设立为「区域公园」（Parque Regional），是西班牙最早一批以盐沼湿地为核心的自然保护区之一。"
       },
       {
         "period": "1994 年至今",
@@ -219,7 +267,7 @@
     "city": "城市",
     "cityValue": "圣佩德罗德尔皮纳塔尔，穆尔西亚",
     "googleRating": "谷歌评分",
-    "googleRatingValue": "4.6 (12,499)",
+    "googleRatingValue": "4.6 (12,561)",
     "address": "地址",
     "addressValue": "30740 San Pedro del Pinatar, Murcia, Spain",
     "plusCode": "Plus Code",
@@ -342,13 +390,6 @@
         "desc": "沿海岸沙丘延伸，通向面向地中海的拉利亚纳海滩。途中沙地行走略费力，但视野开阔，日落景色极佳。"
       },
       {
-        "name": "卡韦索瞭望步道（Cabezo de la Fuente）",
-        "length": "约 1–2 km",
-        "time": "约 30–45 分钟",
-        "difficulty": "moderate",
-        "desc": "登上园内小丘，居高俯瞰盐田、泻湖与梅诺尔海全景。路线有一定起伏，适合喜欢登高望远的游客。"
-      },
-      {
         "name": "风车海滨环线（Molino de Quintín）",
         "length": "约 4 km",
         "time": "约 1.5–2 小时",
@@ -409,47 +450,11 @@
     "showLess": "收起照片"
   },
   "reviews": {
-    "title": "游客评价",
+    "title": "游客评分",
     "declaration": "评价信息可通过Google地图查看。",
     "moreReviews": "在Google地图上查看更多评价",
-    "items": [
-      {
-        "name": "Carlos M.",
-        "rating": 5,
-        "date": "2026-03-15",
-        "text": "一个绝对壮观的自然公园。你在这里可以观察到的鸟类种类令人难以置信。如果你在穆尔西亚地区，一定要来参观。"
-      },
-      {
-        "name": "Laura G.",
-        "rating": 5,
-        "date": "2026-02-28",
-        "text": "非常适合宁静散步的地方。盐田、大海和沙丘的结合是独一无二的。非常适合摄影爱好者。"
-      },
-      {
-        "name": "Antonio R.",
-        "rating": 5,
-        "date": "2026-04-05",
-        "text": "穆尔西亚自治区最好的自然公园之一。讲解牌非常 informative，小径维护得很好。"
-      },
-      {
-        "name": "Maria S.",
-        "rating": 4,
-        "date": "2026-01-20",
-        "text": "观鸟的好地方。我们看到了火烈鸟、反嘴鹬和许多其他物种。一大早去获得最佳体验。"
-      },
-      {
-        "name": "David L.",
-        "rating": 5,
-        "date": "2025-12-10",
-        "text": "圣佩德罗德尔皮纳塔尔的隐藏宝石。从公园北部看日落的景色令人叹为观止。免费入场是一大优点。"
-      },
-      {
-        "name": "Elena F.",
-        "rating": 5,
-        "date": "2025-11-25",
-        "text": "非常适合家庭出游。孩子们很喜欢讲解中心和用双筒望远镜看鸟。非常有教育意义。"
-      }
-    ]
+    "items": [],
+    "count": "12,561"
   },
   "mapSection": {
     "title": "地图位置",
@@ -664,5 +669,9 @@
   "officialManagement": {
     "title": "关于盐田与沙滩自然公园",
     "text": "圣佩德罗德尔皮纳塔尔盐田与沙滩区域公园是西班牙穆尔西亚自治区的一个受保护自然区域。该公园由穆尔西亚地区政府与圣佩德罗德尔皮纳塔尔市议会合作管理，用于保护和公共使用。"
+  },
+  "home": {
+    "topicLinksTitle": "主题指南页面",
+    "topicLinksSubtitle": "规划行程的实用信息：如何到达、停车、观赏火烈鸟、步道、海滩、周边美食与行程建议。"
   }
 }

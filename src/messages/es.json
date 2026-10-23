@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Parque Regional de las Salinas y Arenales de San Pedro del Pinatar (San Pedro del Pinatar) - Guía del Visitante y Ubicación",
-    "description": "Descubre el Parque Regional de las Salinas y Arenales de San Pedro del Pinatar, el emblemático espacio natural en San Pedro del Pinatar, Región de Murcia, España. Consulta el mapa de ubicación, la información de visita, los alrededores como el Mar Menor y la Playa de la Llana, y consejos de viaje."
+    "title": "Salinas de San Pedro del Pinatar: rutas, flamencos y playas",
+    "description": "Guía independiente de las Salinas de San Pedro del Pinatar: cómo llegar, dónde aparcar, rutas, observación de aves, playas y dónde comer cerca."
   },
   "header": {
     "brand": "Salinas y Arenales",
@@ -15,11 +15,14 @@
     "map": "Mapa",
     "backToHome": "Volver al Inicio"
   },
+  "nav": {
+    "home": "Inicio"
+  },
   "hero": {
     "title": "Salinas y Arenales de San Pedro del Pinatar",
     "subtitle": "Parque Natural · Murcia, España",
     "rating": "4.6",
-    "reviewCount": "12.499 reseñas",
+    "reviewCount": "12.561 reseñas",
     "type": "Parque Natural",
     "openMaps": "Ver en Google Maps",
     "imageAlt": "Parque Regional de las Salinas y Arenales de San Pedro del Pinatar - Vista principal en San Pedro del Pinatar, España"
@@ -91,47 +94,92 @@
       "rare": "Escasa",
       "absent": "Ausente"
     },
-    "seasonLabels": ["Prim", "Ver", "Oto", "Inv"],
+    "seasonLabels": [
+      "Prim",
+      "Ver",
+      "Oto",
+      "Inv"
+    ],
     "species": [
       {
         "name": "Flamenco común",
         "nameLocal": "Phoenicopterus roseus",
-        "seasons": ["rare", "rare", "common", "common"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "Avoceta común",
         "nameLocal": "Recurvirostra avosetta",
-        "seasons": ["common", "rare", "common", "rare"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "Cigüeñuela común",
         "nameLocal": "Himantopus himantopus",
-        "seasons": ["common", "common", "rare", "absent"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "Charrancito común",
         "nameLocal": "Sternula albifrons",
-        "seasons": ["common", "common", "rare", "absent"]
+        "seasons": [
+          "common",
+          "common",
+          "rare",
+          "absent"
+        ]
       },
       {
         "name": "Garceta común",
         "nameLocal": "Egretta garzetta",
-        "seasons": ["common", "common", "common", "common"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "Gaviota reidora",
         "nameLocal": "Chroicocephalus ridibundus",
-        "seasons": ["common", "common", "common", "common"]
+        "seasons": [
+          "common",
+          "common",
+          "common",
+          "common"
+        ]
       },
       {
         "name": "Águila pescadora",
         "nameLocal": "Pandion haliaetus",
-        "seasons": ["rare", "absent", "common", "rare"]
+        "seasons": [
+          "rare",
+          "absent",
+          "common",
+          "rare"
+        ]
       },
       {
         "name": "Ostrero euroasiático",
         "nameLocal": "Haematopus ostralegus",
-        "seasons": ["common", "rare", "common", "rare"]
+        "seasons": [
+          "common",
+          "rare",
+          "common",
+          "rare"
+        ]
       }
     ],
     "tip": "Consejos: al amanecer y al atardecer las aves están más activas. Guarda silencio, usa prismáticos o teleobjetivo, no alimentes ni molestes a las aves, y permanece en senderos y observatorios."
@@ -161,9 +209,9 @@
         "content": "Desde el siglo XIX la producción de sal se industrializó y creció con fuerza. Alrededor de las salinas y de la pesca, San Pedro del Pinatar pasó de ser una aldea de pescadores a un pueblo costero. Los salineros, pescadores y marineros forman la memoria social más antigua de la zona."
       },
       {
-        "period": "1985",
+        "period": "1992",
         "title": "El nacimiento del Parque Regional",
-        "content": "Para proteger este mosaico único de salinas, dunas y humedales, el Gobierno Regional de Murcia declaró la zona 'Parque Regional' en 1985, entre las primeras áreas protegidas de España centradas en humedales salineros."
+        "content": "Para proteger este mosaico único de salinas, dunas y humedales, la normativa regional de principios de los años 90 reclasificó y declaró la zona como Parque Regional, entre las áreas protegidas de España centradas en humedales salineros."
       },
       {
         "period": "1994 – Actualidad",
@@ -219,7 +267,7 @@
     "city": "Ciudad",
     "cityValue": "San Pedro del Pinatar, Murcia",
     "googleRating": "Valoración de Google",
-    "googleRatingValue": "4.6 (12.499)",
+    "googleRatingValue": "4.6 (12.561)",
     "address": "Dirección",
     "addressValue": "30740 San Pedro del Pinatar, Murcia, España",
     "plusCode": "Plus Code",
@@ -342,13 +390,6 @@
         "desc": "Discurre entre las dunas costeras hasta la Playa de la Llana, frente al Mediterráneo. Caminar sobre arena cuesta algo más, pero las vistas y los atardeceres son magníficos."
       },
       {
-        "name": "Mirador del Cabezo de la Fuente",
-        "length": "aprox. 1–2 km",
-        "time": "30–45 min",
-        "difficulty": "moderate",
-        "desc": "Sube a la pequeña colina del parque para disfrutar de vistas panorámicas de las salinas, las lagunas y el Mar Menor. Algo de desnivel; ideal para los que gustan de las alturas."
-      },
-      {
         "name": "Ruta del molino y del litoral (Molino de Quintín)",
         "length": "aprox. 4 km",
         "time": "1,5–2 horas",
@@ -409,47 +450,11 @@
     "showLess": "Ver Menos"
   },
   "reviews": {
-    "title": "Reseñas de Visitantes",
+    "title": "Valoración de los visitantes",
     "declaration": "Los comentarios de los visitantes se pueden ver a través de Google Maps.",
     "moreReviews": "Ver más reseñas en Google Maps",
-    "items": [
-      {
-        "name": "Carlos M.",
-        "rating": 5,
-        "date": "2026-03-15",
-        "text": "Un parque natural absolutamente espectacular. La variedad de aves que puedes observar aquí es increíble. Una visita obligada si estás en la Región de Murcia."
-      },
-      {
-        "name": "Laura G.",
-        "rating": 5,
-        "date": "2026-02-28",
-        "text": "Hermoso lugar para un paseo tranquilo. La combinación de salinas, mar y dunas es única. Perfecto para los entusiastas de la fotografía."
-      },
-      {
-        "name": "Antonio R.",
-        "rating": 5,
-        "date": "2026-04-05",
-        "text": "Uno de los mejores parques naturales de la Región de Murcia. Los paneles interpretativos son muy informativos y los senderos están bien mantenidos."
-      },
-      {
-        "name": "María S.",
-        "rating": 4,
-        "date": "2026-01-20",
-        "text": "Excelente lugar para la observación de aves. Vimos flamencos, avocetas y muchas otras especies. Ve temprano por la mañana para la mejor experiencia."
-      },
-      {
-        "name": "David L.",
-        "rating": 5,
-        "date": "2025-12-10",
-        "text": "Una joya escondida en San Pedro del Pinatar. Las vistas del atardecer desde la parte norte del parque son impresionantes. La entrada gratuita es un plus."
-      },
-      {
-        "name": "Elena F.",
-        "rating": 5,
-        "date": "2025-11-25",
-        "text": "Perfecto para una salida familiar. A los niños les encantó el centro de interpretación y mirar las aves a través de los prismáticos. Muy educativo."
-      }
-    ]
+    "items": [],
+    "count": "12.561"
   },
   "mapSection": {
     "title": "Ubicación en el Mapa",
@@ -664,5 +669,9 @@
   "officialManagement": {
     "title": "Sobre las Salinas y Arenales",
     "text": "El Parque Regional de las Salinas y Arenales de San Pedro del Pinatar es un área natural protegida en la Región de Murcia, España. El parque es gestionado por el Gobierno Regional de Murcia en colaboración con el Ayuntamiento de San Pedro del Pinatar para la conservación y el uso público."
+  },
+  "home": {
+    "topicLinksTitle": "Guías y páginas temáticas",
+    "topicLinksSubtitle": "Información práctica para planificar tu visita: cómo llegar, aparcar, ver flamencos, rutas, playas, dónde comer y itinerarios."
   }
 }

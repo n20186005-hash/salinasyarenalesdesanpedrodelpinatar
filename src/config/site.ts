@@ -51,7 +51,10 @@ export const siteConfig = {
 
   // 评分
   rating: '4.6',
-  reviewCount: '12499',
+  reviewCount: '12561',
 };
+
+// 站点绝对 URL（供 sitemap / topic 页 canonical 与 JSON-LD 复用）
+export const SITE_URL = siteConfig.baseUrl;
 
 export type SiteConfig = typeof siteConfig;
