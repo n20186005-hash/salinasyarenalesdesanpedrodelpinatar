@@ -1,0 +1,827 @@
+[
+  {
+    "slug": "cerca/playa-el-mojon",
+    "name": "Playa de El Mojón",
+    "area": "pedro",
+    "kind": "sea",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-el-mojon-666/",
+    "image": "/nearby/playa-el-mojon.jpg",
+    "length": 465,
+    "copy": {
+      "es": {
+        "title": "Playa de El Mojón",
+        "intro": "En el borde del parque regional, El Mojón pasa del paseo de la población a una costa de arena fina frente al Mediterráneo.",
+        "walk": "Entra desde El Mojón y camina hacia el límite del parque; en el regreso, encuadra el cambio de la costa natural al paseo."
+      },
+      "en": {
+        "title": "El Mojón Beach",
+        "intro": "At the edge of the regional park, El Mojón leads from the village promenade to a fine-sand Mediterranean shore.",
+        "walk": "Start in El Mojón and walk toward the park boundary. On your way back, frame the transition from natural shoreline to promenade."
+      },
+      "zh": {
+        "title": "莫洪海滩",
+        "intro": "莫洪紧邻区域公园，从镇上的海滨步道可走到面朝地中海的细沙滩。",
+        "walk": "从莫洪镇入场，沿岸走向公园边界。回程可拍自然岸线过渡到海滨步道的画面。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/museo-del-mar",
+    "name": "Colección Museo del Mar",
+    "area": "pedro",
+    "kind": "museum",
+    "source": "https://www.turismoregiondemurcia.es/es/museo/coleccion-museo-del-mar-19/",
+    "image": "/nearby/museo-del-mar.jpg",
+    "address": "Calle Lorenzo Morales, 1, Hogar del Pescador",
+    "copy": {
+      "es": {
+        "title": "Colección Museo del Mar",
+        "intro": "La cofradía de pescadores reúne maquetas de artes del Mar Menor, nudos marineros y conchas en el Hogar del Pescador.",
+        "walk": "Busca primero la maqueta de las encañizadas y después observa los nudos; ambas piezas ayudan a entender el trabajo detrás de la pesca local."
+      },
+      "en": {
+        "title": "Maritime Museum Collection",
+        "intro": "The fishing guild displays models of Mar Menor fishing gear, maritime knots and shells in the old fishermen’s hall.",
+        "walk": "Start with the reed-trap model and then look at the knots. Together they show the work behind local fishing."
+      },
+      "zh": {
+        "title": "海洋博物馆藏品展",
+        "intro": "渔民行会在渔民之家展出小海传统渔具模型、船用绳结和贝壳。",
+        "walk": "先找传统芦苇渔栅模型，再看绳结，便于理解当地捕鱼的工序。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-de-colon",
+    "name": "Playa de Colón",
+    "area": "ribera",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-colon-668/",
+    "image": "/nearby/playa-de-colon.jpg",
+    "length": 1000,
+    "copy": {
+      "es": {
+        "title": "Playa de Colón",
+        "intro": "Un kilómetro de arena y paseo urbano da espacio para alternar playa y caminata en Santiago de la Ribera.",
+        "walk": "Baja al paseo Colón y recorre un tramo antes de escoger dónde instalarte; guarda la vista longitudinal del arenal para la vuelta."
+      },
+      "en": {
+        "title": "Colón Beach",
+        "intro": "A kilometre of sand and urban promenade gives you room to alternate beach time and walking in Santiago de la Ribera.",
+        "walk": "Join Paseo Colón and walk a little before picking a spot. Save the long view down the beach for the return."
+      },
+      "zh": {
+        "title": "哥伦海滩",
+        "intro": "在圣地亚哥德拉里韦拉，约一公里的沙滩和城市步道适合边走边玩水。",
+        "walk": "先上哥伦步道，走一段再选休息点。回程可沿沙滩长轴取景。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-el-castillico",
+    "name": "Playa El Castillico",
+    "area": "ribera",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-el-castillico-604/",
+    "image": "/nearby/playa-el-castillico.jpg",
+    "length": 450,
+    "copy": {
+      "es": {
+        "title": "Playa El Castillico",
+        "intro": "El Castillico combina una franja de arena dorada con paseo y acceso desde la trama urbana, en el Mar Menor.",
+        "walk": "Usa el paseo para reconocer las bajadas a la arena y elige una antes de cargar con las cosas de playa."
+      },
+      "en": {
+        "title": "El Castillico Beach",
+        "intro": "El Castillico combines golden sand, a promenade and access from the adjoining streets on the Mar Menor.",
+        "walk": "Use the promenade to check the approaches to the sand before carrying your beach gear down."
+      },
+      "zh": {
+        "title": "卡斯蒂利科海滩",
+        "intro": "卡斯蒂利科面向小海潟湖，金色沙滩旁就是步道，可从城区街道进入。",
+        "walk": "先在步道上找好通往沙滩的入口，再带上装备下去。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-barnuevo",
+    "name": "Playa Barnuevo",
+    "area": "ribera",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-barnuevo-667/",
+    "image": "/nearby/playa-barnuevo.jpg",
+    "length": 400,
+    "copy": {
+      "es": {
+        "title": "Playa Barnuevo",
+        "intro": "Barnuevo está junto a la explanada del mismo nombre, en el casco urbano; es una buena parada para combinar paseo y playa.",
+        "walk": "Empieza por la explanada y busca el acceso más cómodo entre las escaleras y la bajada adaptada descrita en la ficha."
+      },
+      "en": {
+        "title": "Barnuevo Beach",
+        "intro": "Barnuevo sits beside its namesake square in town, making it an easy stop for both promenade and beach time.",
+        "walk": "Start at the square and look for the most convenient approach, using the steps or the accessible entry shown in the visitor listing."
+      },
+      "zh": {
+        "title": "巴尔努埃沃海滩",
+        "intro": "巴尔努埃沃海滩紧邻城区同名广场，适合在海滨散步途中停下来。",
+        "walk": "从广场出发，可选台阶或旅游局资料所示的无障碍入口。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-el-pescador",
+    "name": "Playa El Pescador",
+    "area": "ribera",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-el-pescador-535/",
+    "image": "/nearby/playa-el-pescador.jpg",
+    "length": 230,
+    "copy": {
+      "es": {
+        "title": "Playa El Pescador",
+        "intro": "El Pescador es una playa corta y urbana con perfil deportivo y una parada de autobús local cerca.",
+        "walk": "Recorre primero el borde del paseo para localizar las zonas de actividad y escoger dónde descansar sin cruzarlas."
+      },
+      "en": {
+        "title": "El Pescador Beach",
+        "intro": "El Pescador is a short urban beach with a sports focus and a local bus stop nearby.",
+        "walk": "Walk the promenade first to see where activities are taking place and pick a resting spot clear of them."
+      },
+      "zh": {
+        "title": "渔人海滩",
+        "intro": "渔人海滩是短小的城市运动海滩，附近有本地公交站。",
+        "walk": "先沿步道辨认活动区，选一处无需穿越场地的休息点。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-la-hita",
+    "name": "Playa La Hita",
+    "area": "ribera",
+    "kind": "nature",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-la-hita-16776/",
+    "image": "/nearby/playa-la-hita.jpg",
+    "copy": {
+      "es": {
+        "title": "Playa La Hita",
+        "intro": "Entre Santiago de la Ribera y Los Alcázares, antiguas salinas y pequeños humedales hacen de La Hita una parada de observación de aves.",
+        "walk": "Lleva prismáticos y observa desde el acceso señalizado; mira primero el borde de las charcas, donde la vegetación cambia al acercarse al agua."
+      },
+      "en": {
+        "title": "La Hita Beach",
+        "intro": "Between Santiago de la Ribera and Los Alcázares, former salt pans and small wetlands make La Hita a birdwatching stop.",
+        "walk": "Bring binoculars and watch from the marked approach. Scan the pond edges first, where the vegetation changes near the water."
+      },
+      "zh": {
+        "title": "拉伊塔海滩",
+        "intro": "拉伊塔位于圣地亚哥德拉里韦拉与洛斯阿尔卡萨雷斯之间，旧盐田和小片湿地适合观鸟。",
+        "walk": "带望远镜，从有标识的入口观察。先看水塘边缘，临水处的植被层次最明显。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/iglesia-san-francisco-javier",
+    "name": "Iglesia Parroquial de San Francisco Javier",
+    "area": "javier",
+    "kind": "church",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/iglesia-parroquial-de-san-francisco-javier-318/",
+    "image": "/nearby/iglesia-san-francisco-javier.jpg",
+    "address": "Plaza de España",
+    "copy": {
+      "es": {
+        "title": "Iglesia Parroquial de San Francisco Javier",
+        "intro": "La parroquia domina la plaza de España con fachada neoclásica e interior barroco murciano.",
+        "walk": "Cruza la plaza para ver la fachada completa y, si hay acceso, entra después para comparar el interior. Deja la visita interior para fuera de las celebraciones."
+      },
+      "en": {
+        "title": "Church of San Francisco Javier",
+        "intro": "The parish church overlooks Plaza de España with a Neoclassical façade and Murcian Baroque interior.",
+        "walk": "Cross the square for a complete view of the façade and go inside when access permits. Time the interior visit around services."
+      },
+      "zh": {
+        "title": "圣方济各·沙勿略教堂",
+        "intro": "教堂面朝西班牙广场，外立面为新古典主义风格，内部是穆尔西亚巴洛克风格。",
+        "walk": "穿过广场可看完整立面。室内开放时再进去比较两种风格，避开礼拜时段。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/museo-historia-local-san-javier",
+    "name": "Museo de Historia Local de San Javier",
+    "area": "javier",
+    "kind": "museum",
+    "source": "https://www.turismoregiondemurcia.es/es/museo/museo-municipal-47/",
+    "image": "/nearby/museo-historia-local-san-javier.jpg",
+    "address": "Carretera a Cartagena, s/n",
+    "copy": {
+      "es": {
+        "title": "Museo de Historia Local de San Javier",
+        "intro": "El antiguo cuartel de la Guardia Civil conserva el patio y las garitas, y alberga salas sobre la vida tradicional de San Javier.",
+        "walk": "Observa primero la planta en L del edificio y empieza después por la colección etnológica para relacionar los objetos con los oficios del municipio."
+      },
+      "en": {
+        "title": "San Javier Local History Museum",
+        "intro": "The former Civil Guard barracks retains its courtyard and sentry boxes and houses exhibits on traditional life in San Javier.",
+        "walk": "Notice the L-shaped plan before starting in the ethnology collection, where objects give context to local trades."
+      },
+      "zh": {
+        "title": "圣哈维尔地方历史博物馆",
+        "intro": "旧国民警卫队营房保留庭院和岗亭，展厅介绍圣哈维尔的传统生活。",
+        "walk": "先辨认建筑的 L 形布局，再从民俗展入手，把展品和当地传统行当联系起来。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/iglesia-santiago-apostol",
+    "name": "Iglesia de Santiago Apóstol",
+    "area": "ribera",
+    "kind": "church",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/iglesia-santiago-apostol-7666/",
+    "image": "/nearby/iglesia-santiago-apostol.jpg",
+    "address": "Avenida Sandoval",
+    "copy": {
+      "es": {
+        "title": "Iglesia de Santiago Apóstol",
+        "intro": "La parroquia de avenida Sandoval tiene una fachada moderna con cruces dedicadas al apóstol y raíces en la primera capilla de la localidad.",
+        "walk": "Mira las cruces de la fachada desde la avenida y enlaza después a pie con la ribera; comprueba el acceso antes de entrar."
+      },
+      "en": {
+        "title": "Church of Santiago Apóstol",
+        "intro": "The parish church on Avenida Sandoval has a modern façade decorated with the apostle’s crosses and roots in the town’s first chapel.",
+        "walk": "Look for the crosses from the avenue and continue on foot to the waterfront. Check access before going inside."
+      },
+      "zh": {
+        "title": "圣雅各教堂",
+        "intro": "大道上的这座教堂外立面采用现代设计，饰有圣雅各十字，历史可追溯至镇上早期的小礼拜堂。",
+        "walk": "先在大道上看立面十字，再步行去海滨。入内前查看开放情况。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/capilla-del-carmen",
+    "name": "Capilla del Carmen",
+    "area": "ribera",
+    "kind": "church",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/capilla-del-carmen-8946/",
+    "image": "/nearby/capilla-del-carmen.jpg",
+    "address": "Plaza del Segura",
+    "copy": {
+      "es": {
+        "title": "Capilla del Carmen",
+        "intro": "La pequeña capilla de plaza del Segura está ligada a la tradición marinera de la Virgen del Carmen y su procesión por el Mar Menor.",
+        "walk": "Observa la capilla desde la plaza y luego camina hacia el agua para entender cómo se relaciona la fiesta con la vida del paseo."
+      },
+      "en": {
+        "title": "Capilla del Carmen",
+        "intro": "The chapel on Plaza del Segura is tied to the seafaring tradition of Our Lady of Mount Carmel and her procession on the Mar Menor.",
+        "walk": "View the chapel from the square and then walk to the shore to see how the celebration connects with the waterfront."
+      },
+      "zh": {
+        "title": "卡门小礼拜堂",
+        "intro": "塞古拉广场的小礼拜堂与渔民敬奉卡门圣母的传统有关，庆典时有水上游行。",
+        "walk": "从广场观察礼拜堂，再走到水边，体会庆典与滨水生活的联系。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/ermita-y-pinada-san-blas",
+    "name": "Ermita de San Blas y Pinada",
+    "area": "ribera",
+    "kind": "church",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/ermita-de-san-blas-y-pinada-8945/",
+    "image": "/nearby/ermita-y-pinada-san-blas.jpg",
+    "copy": {
+      "es": {
+        "title": "Ermita de San Blas y Pinada",
+        "intro": "Entre San Javier y Santiago de la Ribera, la ermita y la pinada cuentan la historia del barrio de San Blas; la capilla anterior formaba parte de una casa solariega.",
+        "walk": "Empieza por la pinada y acércate a la ermita desde los caminos públicos; fíjate en el cambio entre arbolado y arquitectura del barrio."
+      },
+      "en": {
+        "title": "San Blas Chapel and Pine Grove",
+        "intro": "Between San Javier and Santiago de la Ribera, the chapel and pines tell the story of the San Blas district. The earlier chapel stood within a country house.",
+        "walk": "Start in the pine grove and approach the chapel along public paths, noticing how the neighbourhood shifts from trees to buildings."
+      },
+      "zh": {
+        "title": "圣布拉斯礼拜堂与松林",
+        "intro": "礼拜堂和松林位于圣哈维尔与海滨之间。早期礼拜堂曾是乡间宅邸的一部分。",
+        "walk": "从松林开始，走公共步道接近礼拜堂，留意林地到街区建筑的过渡。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/monumento-al-cadete",
+    "name": "Monumento al Cadete",
+    "area": "ribera",
+    "kind": "outdoor",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/monumento-al-cadete-10301/",
+    "image": "/nearby/monumento-al-cadete.jpg",
+    "address": "Paseo Colón, Explanada Barnuevo",
+    "copy": {
+      "es": {
+        "title": "Monumento al Cadete",
+        "intro": "El cadete de bronce de Manuel Páez recuerda la presencia de los alumnos de aviación en el paisaje de Santiago de la Ribera.",
+        "walk": "Desde la explanada Barnuevo busca el cadete en el paseo Colón y fotografía su silueta con la ribera al fondo."
+      },
+      "en": {
+        "title": "Cadet Monument",
+        "intro": "Manuel Páez’s bronze cadet recalls the aviation students who became a familiar sight in Santiago de la Ribera.",
+        "walk": "From Barnuevo square, find the cadet on Paseo Colón and frame the figure with the waterfront behind it."
+      },
+      "zh": {
+        "title": "军校学员雕像",
+        "intro": "曼努埃尔·帕埃斯创作的青铜学员像，记录了航空学员在这座海滨小镇的身影。",
+        "walk": "从巴尔努埃沃广场走上哥伦步道找雕像，可用海滨作背景拍摄。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/monumento-patrulla-aguila",
+    "name": "Monumento Piloto Patrulla Águila",
+    "area": "javier",
+    "kind": "outdoor",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/monumento-piloto-patrulla-aguila-14135/",
+    "image": "/nearby/monumento-patrulla-aguila.jpg",
+    "address": "Parque Almansa, Avenida Aviación Española",
+    "copy": {
+      "es": {
+        "title": "Monumento Piloto Patrulla Águila",
+        "intro": "El piloto en bronce de tamaño natural conmemora cuatro décadas de la Patrulla Águila al inicio de la avenida Aviación Española.",
+        "walk": "Acércate desde el parque Almansa y cambia de ángulo para ver los detalles del uniforme y el contexto de la avenida."
+      },
+      "en": {
+        "title": "Patrulla Águila Pilot Monument",
+        "intro": "A life-sized bronze pilot at the start of Avenida Aviación Española commemorates four decades of the Patrulla Águila flying team.",
+        "walk": "Approach from Parque Almansa and change angles to see the uniform details and the avenue around the statue."
+      },
+      "zh": {
+        "title": "雄鹰飞行表演队纪念像",
+        "intro": "西班牙航空大道入口的等身青铜飞行员像，纪念雄鹰飞行表演队四十周年。",
+        "walk": "从阿尔曼萨公园接近，换个角度看制服细节和雕像与大道的关系。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-de-la-concha",
+    "name": "Playa de La Concha",
+    "area": "alcazares",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-la-concha-533/",
+    "image": "/nearby/playa-de-la-concha.jpg",
+    "copy": {
+      "es": {
+        "title": "Playa de La Concha",
+        "intro": "El club náutico, el puerto y un balneario tradicional dan a La Concha una vista distinta de la ribera urbana.",
+        "walk": "Empieza por el paseo, busca el balneario desde tierra y recorre la arena sin entrar en las zonas de maniobra del puerto."
+      },
+      "en": {
+        "title": "La Concha Beach",
+        "intro": "The yacht club, harbour and traditional bathing pavilion give La Concha a distinctive urban waterfront.",
+        "walk": "Start on the promenade, spot the bathing pavilion from land and keep clear of harbour operating areas when walking the beach."
+      },
+      "zh": {
+        "title": "拉孔查海滩",
+        "intro": "游艇俱乐部、港口和传统浴场亭构成拉孔查独特的城市岸线。",
+        "walk": "先走步道，在岸上找传统浴场亭，走沙滩时避开港口作业区域。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-carrion",
+    "name": "Playa Carrión",
+    "area": "alcazares",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-carrion-692/",
+    "image": "/nearby/playa-carrion.jpg",
+    "copy": {
+      "es": {
+        "title": "Playa Carrión",
+        "intro": "El paseo Carrión acompaña a esta playa del centro de Los Alcázares y permite acercarse al agua entre tramos del recorrido urbano.",
+        "walk": "Entra desde el paseo y alarga la caminata hasta el cruce con calle Cartagena para localizar el homenaje a Saza."
+      },
+      "en": {
+        "title": "Carrión Beach",
+        "intro": "Paseo Carrión runs along this central Los Alcázares beach, making it easy to step down to the water during a town walk.",
+        "walk": "Enter from the promenade and continue to Calle Cartagena to find the tribute to Saza."
+      },
+      "zh": {
+        "title": "卡里翁海滩",
+        "intro": "卡里翁步道沿着洛斯阿尔卡萨雷斯市中心的海滩延伸，逛街途中就能走到水边。",
+        "walk": "从步道进入，再走到卡塔赫纳街交叉口，可顺路看演员萨萨的纪念像。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-manzanares",
+    "name": "Playa Manzanares",
+    "area": "alcazares",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-manzanares-691/",
+    "image": "/nearby/playa-manzanares.jpg",
+    "copy": {
+      "es": {
+        "title": "Playa Manzanares",
+        "intro": "Manzanares abre una vista tranquila al Mar Menor y al frente histórico de Los Alcázares.",
+        "walk": "Camina junto a la orilla y vuelve por el paseo para comparar las vistas del agua y de las fachadas históricas."
+      },
+      "en": {
+        "title": "Manzanares Beach",
+        "intro": "Manzanares opens onto a quiet view of the Mar Menor and the historic Los Alcázares waterfront.",
+        "walk": "Walk by the water and return on the promenade for different views of the lagoon and historic façades."
+      },
+      "zh": {
+        "title": "曼萨纳雷斯海滩",
+        "intro": "曼萨纳雷斯海滩面向平静的小海潟湖与洛斯阿尔卡萨雷斯老海滨。",
+        "walk": "去程沿水边走，回程上步道，分别看看潟湖与老建筑立面。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-del-espejo",
+    "name": "Playa del Espejo",
+    "area": "alcazares",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-del-espejo-690/",
+    "image": "/nearby/playa-del-espejo.jpg",
+    "copy": {
+      "es": {
+        "title": "Playa del Espejo",
+        "intro": "La plaza del Espejo conecta esta playa con el centro turístico de Los Alcázares y es su referencia más fácil de reconocer.",
+        "walk": "Queda en la plaza si vas en grupo y baja desde allí al paseo; al regresar, usa la plaza como punto de reunión."
+      },
+      "en": {
+        "title": "El Espejo Beach",
+        "intro": "Plaza del Espejo connects the beach with central Los Alcázares and makes an easy landmark for finding it.",
+        "walk": "Meet at the square if you are with a group, then step onto the promenade. Use the same landmark for regrouping later."
+      },
+      "zh": {
+        "title": "埃斯佩霍海滩",
+        "intro": "埃斯佩霍广场连接海滩和镇上的旅游中心，也是最容易辨认的入口地标。",
+        "walk": "结伴出游可约在广场集合，再下到海滨步道。回程也方便在原地会合。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-de-las-palmeras",
+    "name": "Playa de Las Palmeras",
+    "area": "alcazares",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-las-palmeras-534/",
+    "image": "/nearby/playa-de-las-palmeras.jpg",
+    "copy": {
+      "es": {
+        "title": "Playa de Las Palmeras",
+        "intro": "Las palmeras del paseo marcan este tramo entre Los Alcázares y Los Narejos, con acceso desde el frente urbano.",
+        "walk": "Entra entre las avenidas Carril de las Palmeras y Mariano Ballester y recorre el paseo para encuadrar las palmeras con el agua de fondo."
+      },
+      "en": {
+        "title": "Las Palmeras Beach",
+        "intro": "Palms line this section of promenade between Los Alcázares and Los Narejos, with access from the adjoining town streets.",
+        "walk": "Enter between Avenida Carril de las Palmeras and Avenida Mariano Ballester and walk the promenade for palms against the lagoon."
+      },
+      "zh": {
+        "title": "棕榈海滩",
+        "intro": "两镇之间的步道棕榈成列，可从沿岸城区街道进入沙滩。",
+        "walk": "从两条大道之间上步道，沿路找棕榈树与潟湖同框的机位。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-de-los-narejos",
+    "name": "Playa de Los Narejos",
+    "area": "alcazares",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-los-narejos-661/",
+    "image": "/nearby/playa-de-los-narejos.jpg",
+    "length": 1400,
+    "copy": {
+      "es": {
+        "title": "Playa de Los Narejos",
+        "intro": "La playa de Punta Calera combina arena dorada, paseo amplio y terrazas en el núcleo de Los Narejos.",
+        "walk": "Fija Punta Calera como referencia y recorre el paseo antes de elegir entre arena, terraza o continuar a pie por la ribera."
+      },
+      "en": {
+        "title": "Los Narejos Beach",
+        "intro": "The Punta Calera beach has golden sand, a wide promenade and terraces along the Los Narejos waterfront.",
+        "walk": "Use Punta Calera as your landmark and walk the promenade before choosing the sand, a terrace or a longer waterfront walk."
+      },
+      "zh": {
+        "title": "洛斯纳雷霍斯海滩",
+        "intro": "蓬塔卡莱拉一带的这片沙滩有金色沙地、宽阔步道和沿海露台。",
+        "walk": "以蓬塔卡莱拉为定位点，先走一段步道，再决定去沙滩、露台还是继续沿湖散步。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-las-salinas-los-alcazares",
+    "name": "Playa de Las Salinas",
+    "area": "alcazares",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-las-salinas-585/",
+    "image": "/nearby/playa-las-salinas-los-alcazares.jpg",
+    "length": 1200,
+    "copy": {
+      "es": {
+        "title": "Playa de Las Salinas",
+        "intro": "Esta playa del Mar Menor linda con el entorno de La Hita y tiene arena más gruesa que muchos tramos urbanos de la ribera.",
+        "walk": "Selecciona Los Alcázares en el mapa y mira hacia La Hita desde la orilla; la playa homónima de San Pedro queda en el Mediterráneo."
+      },
+      "en": {
+        "title": "Las Salinas Beach, Los Alcázares",
+        "intro": "This Mar Menor beach borders the La Hita area and has coarser sand than many urban stretches along the lagoon.",
+        "walk": "Select Los Alcázares on the map and look toward La Hita from the shore. The San Pedro beach with the same name faces the Mediterranean."
+      },
+      "zh": {
+        "title": "洛斯阿尔卡萨雷斯盐滩",
+        "intro": "这片小海潟湖岸的沙滩靠近拉伊塔，沙粒比很多城镇岸段更粗。",
+        "walk": "地图上选洛斯阿尔卡萨雷斯，从岸边朝拉伊塔方向观察。同名的圣佩德罗盐滩在地中海一侧。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/torre-del-rame",
+    "name": "Torre del Rame",
+    "area": "alcazares",
+    "kind": "outdoor",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/torre-del-rame-384/",
+    "image": "/nearby/torre-del-rame.jpg",
+    "address": "Las Lomas del Rame",
+    "copy": {
+      "es": {
+        "title": "Torre del Rame",
+        "intro": "La torre rural de finales del siglo XVI recuerda la defensa de las tierras cercanas frente a incursiones desde la costa.",
+        "walk": "Dirígete a Las Lomas del Rame y busca una vista exterior desde el acceso público para apreciar la torre y el paisaje de palmeras."
+      },
+      "en": {
+        "title": "Torre del Rame",
+        "intro": "The late-16th-century rural tower recalls the defence of nearby estates against raids from the coast.",
+        "walk": "Head to Las Lomas del Rame and find an exterior view from the public approach to take in the tower and palms together."
+      },
+      "zh": {
+        "title": "拉梅防御塔",
+        "intro": "这座十六世纪末的乡间塔楼，曾用于防御来自海岸的侵袭。",
+        "walk": "前往拉梅山丘，从公共通道找外景机位，把塔楼和周围棕榈纳入画面。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/balneario-la-encarnacion",
+    "name": "Balneario La Encarnación",
+    "area": "alcazares",
+    "kind": "hotel",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/balneario-la-encarnacion-377/",
+    "image": "/nearby/balneario-la-encarnacion.jpg",
+    "address": "Calle Condesa, 1",
+    "copy": {
+      "es": {
+        "title": "Balneario La Encarnación",
+        "intro": "La Encarnación funciona como alojamiento en un balneario de 1904, cuando los baños impulsaban el turismo junto al Mar Menor.",
+        "walk": "Entra por calle Condesa para orientarte y consulta en recepción el acceso a los espacios comunes, especialmente si viajas en grupo."
+      },
+      "en": {
+        "title": "La Encarnación Historic Bathing Hotel",
+        "intro": "La Encarnación operates as a hotel in a bathing establishment dating to 1904, when bathing helped drive Mar Menor tourism.",
+        "walk": "Approach via Calle Condesa and ask reception about access to the common spaces, especially if travelling in a group."
+      },
+      "zh": {
+        "title": "恩卡纳西翁历史浴场旅馆",
+        "intro": "恩卡纳西翁仍经营住宿，建筑可追溯到 1904 年，见证小海浴场带动旅游的年代。",
+        "walk": "从孔德萨街到达后，向前台询问公共空间的参观方式。团体出行时尤其值得先联系。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/museo-aeronautico-los-alcazares",
+    "name": "Museo Aeronáutico Municipal",
+    "area": "alcazares",
+    "kind": "museum",
+    "source": "https://www.turismoregiondemurcia.es/es/museo/museo-aeronautico-municipal-54/",
+    "image": "/nearby/museo-aeronautico-los-alcazares.jpg",
+    "address": "Avenida de la Libertad, 37",
+    "copy": {
+      "es": {
+        "title": "Museo Aeronáutico Municipal",
+        "intro": "Junto al antiguo aeródromo, las maquetas, fotografías y hélices ayudan a seguir la historia de la base aérea.",
+        "walk": "Empieza con las fotografías aéreas para situar el aeródromo y pasa luego a las hélices y maquetas para comparar escalas."
+      },
+      "en": {
+        "title": "Los Alcázares Municipal Aviation Museum",
+        "intro": "Models, photographs and propellers beside the former airfield trace the history of the air base.",
+        "walk": "Start with the aerial photographs to locate the airfield, then compare the scale of the models and propellers."
+      },
+      "zh": {
+        "title": "洛斯阿尔卡萨雷斯航空博物馆",
+        "intro": "旧机场旁的展馆借模型、照片和螺旋桨讲述当地空军基地的历史。",
+        "walk": "先看航拍照片定位旧机场，再看模型和螺旋桨，比较不同展品的尺度。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/balsas-romanas-de-los-diegos",
+    "name": "Balsas Romanas de Los Diegos",
+    "area": "alcazares",
+    "kind": "outdoor",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/balsas-romanas-de-los-diegos-6918/",
+    "image": "/nearby/balsas-romanas-de-los-diegos.jpg",
+    "address": "Avenida de Europa / Avenida Radio Baliza Oscar",
+    "copy": {
+      "es": {
+        "title": "Balsas Romanas de Los Diegos",
+        "intro": "En Los Narejos, los restos de las balsas documentan la actividad de un asentamiento romano junto al Mar Menor.",
+        "walk": "Busca el cruce de avenida de Europa y Radio Baliza Oscar y observa las estructuras desde el perímetro habilitado."
+      },
+      "en": {
+        "title": "Los Diegos Roman Basins",
+        "intro": "In Los Narejos, the basin remains document activity at a Roman settlement by the Mar Menor.",
+        "walk": "Find the corner of Avenida de Europa and Radio Baliza Oscar and view the structures from the designated perimeter."
+      },
+      "zh": {
+        "title": "洛斯迭戈斯罗马遗址",
+        "intro": "洛斯纳雷霍斯的池状遗迹，记录了小海潟湖旁罗马聚落的活动。",
+        "walk": "找到欧洲大道与奥斯卡无线电信标大道的路口，从指定边界观察遗迹。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/monumento-jose-sazatornil",
+    "name": "Monumento al actor Jose Sazatornil",
+    "area": "alcazares",
+    "kind": "outdoor",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/monumento-al-actor-jose-sazatornil-6917/",
+    "image": "/nearby/monumento-jose-sazatornil.jpg",
+    "address": "Paseo Carrión / Calle Cartagena",
+    "copy": {
+      "es": {
+        "title": "Monumento al actor Jose Sazatornil",
+        "intro": "La escultura de Saza recuerda al actor que pasó más de cincuenta veranos en Los Alcázares.",
+        "walk": "Localiza el cruce del paseo Carrión con calle Cartagena y mira el bronce desde dos ángulos antes de seguir la caminata junto a la laguna."
+      },
+      "en": {
+        "title": "José Sazatornil Monument",
+        "intro": "The Saza statue remembers the actor who spent more than fifty summers in Los Alcázares.",
+        "walk": "Find Paseo Carrión at Calle Cartagena, view the bronze from two angles, then continue along the lagoon."
+      },
+      "zh": {
+        "title": "何塞·萨萨托尼尔纪念像",
+        "intro": "萨萨的雕像纪念这位曾在洛斯阿尔卡萨雷斯度过五十多个夏天的演员。",
+        "walk": "在卡里翁步道和卡塔赫纳街路口找到青铜像，换个方向观察后继续沿湖走。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-del-estacio",
+    "name": "Playa del Estacio",
+    "area": "manga",
+    "kind": "sea",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-del-estacio-536/",
+    "image": "/nearby/playa-del-estacio.jpg",
+    "length": 2900,
+    "copy": {
+      "es": {
+        "title": "Playa del Estacio",
+        "intro": "El Estacio es una larga playa de arena dorada en la cara mediterránea de La Manga, con accesos desde las urbanizaciones.",
+        "walk": "Desde la Gran Vía, elige un acceso público y deja que el oleaje visible desde la orilla decida si pasas el rato en la arena o en el agua."
+      },
+      "en": {
+        "title": "El Estacio Beach",
+        "intro": "El Estacio is a long golden beach on La Manga’s Mediterranean side, with access from the residential developments.",
+        "walk": "Choose a public access from Gran Vía and check the waves from shore before deciding between a walk and a swim."
+      },
+      "zh": {
+        "title": "埃斯塔西奥海滩",
+        "intro": "埃斯塔西奥是拉曼加地中海侧的长条金色沙滩，可从沿岸住宅区进入。",
+        "walk": "从主干道选公共入口，先在岸上看浪况，再决定散步或下水。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/ensenada-del-esparto",
+    "name": "Playa Ensenada del Esparto",
+    "area": "manga",
+    "kind": "sea",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-ensenada-del-esparto-562/",
+    "image": "/nearby/ensenada-del-esparto.jpg",
+    "length": 2600,
+    "copy": {
+      "es": {
+        "title": "Playa Ensenada del Esparto",
+        "intro": "La ensenada forma un largo arco mediterráneo ante una zona residencial de La Manga y cuenta con paseo.",
+        "walk": "Busca el paseo desde la Gran Vía y mira primero a lo largo de la curva antes de bajar a la arena."
+      },
+      "en": {
+        "title": "Ensenada del Esparto Beach",
+        "intro": "This long Mediterranean bay curves in front of a residential part of La Manga and has a seafront promenade.",
+        "walk": "Find the promenade from Gran Vía and look along the full curve before stepping down onto the sand."
+      },
+      "zh": {
+        "title": "埃斯帕托湾海滩",
+        "intro": "这处地中海长湾沿拉曼加住宅区弯出一道弧线，岸旁设有步道。",
+        "walk": "从主干道找到步道，下沙前先沿着湾岸看一遍弧线。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-el-pudrimel",
+    "name": "Playa El Pudrimel",
+    "area": "manga",
+    "kind": "sea",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-el-pudrimel-537/",
+    "image": "/nearby/playa-el-pudrimel.jpg",
+    "length": 1500,
+    "copy": {
+      "es": {
+        "title": "Playa El Pudrimel",
+        "intro": "El Pudrimel ofrece arena fina en la orilla mediterránea de La Manga, donde la ficha regional destaca la presencia de posidonia.",
+        "walk": "Llegando desde la Gran Vía, toma el acceso señalizado y observa la línea de arribazón sin retirar algas ni restos naturales."
+      },
+      "en": {
+        "title": "El Pudrimel Beach",
+        "intro": "El Pudrimel has fine sand on La Manga’s Mediterranean side, where the regional visitor guide notes seagrass.",
+        "walk": "From Gran Vía take the signed access and look along the strandline, leaving seaweed and natural debris where it lies."
+      },
+      "zh": {
+        "title": "普德里梅尔海滩",
+        "intro": "普德里梅尔位于拉曼加地中海一侧，有细沙，旅游资料也标出了附近的海草。",
+        "walk": "从主干道走标识入口，观察潮水留下的沉积带，把海草和自然残留留在原处。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/playa-la-veneziola",
+    "name": "Playa La Veneziola",
+    "area": "manga",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-la-veneziola-(veneciola)-673/",
+    "image": "/nearby/playa-la-veneziola.jpg",
+    "length": 1500,
+    "copy": {
+      "es": {
+        "title": "Playa La Veneziola",
+        "intro": "Cerca del extremo norte de La Manga, La Veneziola mira al Mar Menor y tiene arena de grano grueso.",
+        "walk": "Desde la Gran Vía, escoge el acceso al lado de la laguna y mira el horizonte hacia las salinas; llega por carretera por La Manga."
+      },
+      "en": {
+        "title": "La Veneziola Beach",
+        "intro": "Near La Manga’s northern tip, La Veneziola faces the Mar Menor and has coarse sand.",
+        "walk": "From Gran Vía, take the lagoon-side approach for views toward the salt flats. For road access, come through La Manga."
+      },
+      "zh": {
+        "title": "韦内西奥拉海滩",
+        "intro": "韦内西奥拉接近拉曼加北端，面朝小海潟湖，沙粒较粗。",
+        "walk": "从主干道往潟湖侧入口走，可望向盐田方向。驾车须经拉曼加进入。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/balneario-de-los-viudes",
+    "name": "Balneario de los Viudes",
+    "area": "ribera",
+    "kind": "outdoor",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/balenario-viudes-16158/",
+    "image": "/nearby/balneario-de-los-viudes.jpg",
+    "address": "Paseo Colón",
+    "copy": {
+      "es": {
+        "title": "Balneario de los Viudes",
+        "intro": "El balneario de los Viudes recupera en el paseo Colón la forma de los antiguos baños sobre pilotes del Mar Menor.",
+        "walk": "Desde el paseo observa el acceso al balneario y su relación con el agua; fotografía el perfil desde tierra para que se vean los pilotes."
+      },
+      "en": {
+        "title": "Los Viudes Bathing Pavilion",
+        "intro": "The Los Viudes pavilion restores the form of traditional Mar Menor bathing structures on piles along Paseo Colón.",
+        "walk": "From the promenade, look at how the pavilion meets the water. Photograph it from land to include the piles in the frame."
+      },
+      "zh": {
+        "title": "比乌德斯传统浴场平台",
+        "intro": "哥伦步道上的比乌德斯浴场，重现小海潟湖传统的架桩浴场样式。",
+        "walk": "从步道看浴场如何伸入水中，在岸上侧拍可把支撑桩带进画面。"
+      }
+    }
+  },
+  {
+    "slug": "cerca/monumento-al-peregrino",
+    "name": "Monumento al Peregrino",
+    "area": "ribera",
+    "kind": "outdoor",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/monumento-al-peregrino-10528/",
+    "image": "/nearby/monumento-al-peregrino.jpg",
+    "address": "Explanada Barnuevo",
+    "copy": {
+      "es": {
+        "title": "Monumento al Peregrino",
+        "intro": "El Santiago peregrino de Juan José Quirós señala en la explanada Barnuevo el kilómetro cero de un itinerario jacobeo local.",
+        "walk": "Busca la marca en la piedra bajo el bronce antes de recorrer la explanada hacia la iglesia de Santiago Apóstol."
+      },
+      "en": {
+        "title": "Pilgrim Monument",
+        "intro": "Juan José Quirós’s pilgrim figure marks kilometre zero of a local Camino route at Barnuevo square.",
+        "walk": "Find the mark on the stone beneath the bronze before crossing the square toward the Church of Santiago Apóstol."
+      },
+      "zh": {
+        "title": "朝圣者纪念像",
+        "intro": "胡安·何塞·基罗斯创作的朝圣者像，标记了巴尔努埃沃广场圣雅各之路一条地方路线的零公里。",
+        "walk": "先看青铜像脚下石座的标记，再穿过广场走向圣雅各教堂。"
+      }
+    }
+  }
+]

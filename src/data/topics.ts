@@ -1482,17 +1482,17 @@ export const TOPICS: Topic[] = [
       'Marina de las Salinas: paseo portuario, restauración, aparcamiento y enlace con la playa y los baños de lodo.',
     content: {
       es: {
-        metaTitle: 'Marina de las Salinas (Lo Pagán): paseo, restaurante y playa',
+        metaTitle: 'Marina de las Salinas (San Pedro del Pinatar): puerto y paseo',
         metaDescription:
           'Guía de la Marina de las Salinas: paseo marítimo, restauración, aparcamiento y cómo enlaza con la playa y los baños de lodo.',
         h1: 'Marina de las Salinas',
         intro:
-          'La Marina de las Salinas es el frente portuario y de ocio de Lo Pagán, junto al parque. Reúne paseo, restauración y acceso al Mar Menor, y es un punto cómodo para combinar naturaleza y gastronomía en la misma mañana.',
+          'La Marina de las Salinas ocupa el muelle sur del puerto de San Pedro del Pinatar, en el lado mediterráneo del parque. Combina el frente portuario y la restauración con un paseo hacia la playa de La Llana.',
         sections: [
           {
             heading: 'El paseo y el puerto',
             body: [
-              "El paseo de la marina bordea las aguas del Mar Menor con vistas a las barcas y a las salinas al fondo.",
+              "El paseo discurre en torno a la dársena mediterránea, con vistas a las embarcaciones y el entorno salinero.",
               'Es una zona llana y agradable para caminar, con accesos que enlazan a pie o en bici con el resto del entorno.',
             ],
           },
@@ -1506,8 +1506,8 @@ export const TOPICS: Topic[] = [
           {
             heading: 'Playa y baños de lodo',
             body: [
-              "Desde la marina se camina a las playas del Mar Menor y a la zona de baños de lodo de Lo Pagán.",
-              'Es buena base si quieres alternar el paseo de la marina con un baño en la laguna o una caminata por las pasarelas.',
+              "Desde la marina puedes continuar a La Llana. Para los baños de lodo, dirígete al Molino de Quintín en el lado del Mar Menor.",
+              'Organiza el paseo por la dársena con una visita a la costa mediterránea y reserva los baños de lodo para la parada en Lo Pagán.',
             ],
           },
           {
@@ -1521,7 +1521,7 @@ export const TOPICS: Topic[] = [
         faq: [
           {
             q: '¿La Marina de las Salinas es el mismo pueblo que Lo Pagán?',
-            a: 'Están en el mismo frente costero de Lo Pagán; la marina es la parte portuaria y de ocio, junto al parque.',
+            a: 'La marina está en el muelle sur del puerto de San Pedro, en el Mediterráneo. El puerto de Lo Pagán da al Mar Menor.',
           },
           {
             q: '¿Se puede comer bien en la marina?',
@@ -1529,22 +1529,22 @@ export const TOPICS: Topic[] = [
           },
           {
             q: '¿Desde aquí se llega a los baños de lodo?',
-            a: 'Sí, a pie o en bici por el frente marítimo; la zona de lodo está en la orilla del Mar Menor de Lo Pagán.',
+            a: 'Usa el mapa de los baños de lodo para llegar al acceso junto al Molino de Quintín, en la orilla de Lo Pagán.',
           },
         ],
       },
       en: {
-        metaTitle: 'Marina de las Salinas (Lo Pagán): promenade, dining and beach',
+        metaTitle: 'Marina de las Salinas (San Pedro del Pinatar): harbour and promenade',
         metaDescription:
           'Guide to the Marina de las Salinas: seafront walk, dining, parking and how it links to the beach and mud baths.',
         h1: 'Marina de las Salinas',
         intro:
-          'The Marina de las Salinas is the harbour and leisure front of Lo Pagán, next to the park. It brings together a promenade, dining and access to the Mar Menor, and is a handy spot to mix nature and food in the same morning.',
+          'The marina occupies the south quay of San Pedro del Pinatar’s harbour, on the Mediterranean side of the park. Walk around the marina and continue toward La Llana beach.',
         sections: [
           {
             heading: 'The promenade and harbour',
             body: [
-              'The marina walk skirts the Mar Menor waters with views of the boats and the salt flats in the background.',
+              'The promenade overlooks the Mediterranean marina, with views of the boats and the salt pans nearby.',
               'It is a flat, pleasant area to walk, with paths linking on foot or by bike to the rest of the surroundings.',
             ],
           },
@@ -1558,8 +1558,8 @@ export const TOPICS: Topic[] = [
           {
             heading: 'Beach and mud baths',
             body: [
-              'From the marina you walk to the Mar Menor beaches and to the Lo Pagán mud-bath area.',
-              'It is a good base if you want to alternate the marina walk with a lagoon swim or a boardwalk stroll.',
+              'Continue on foot from the marina to La Llana. For the mud baths, head to the Quintín windmill on the Mar Menor side.',
+              'Pair the marina with a Mediterranean beach walk and save the mud baths for your stop in Lo Pagán.',
             ],
           },
           {
@@ -1573,7 +1573,7 @@ export const TOPICS: Topic[] = [
         faq: [
           {
             q: 'Is the Marina de las Salinas the same as Lo Pagán?',
-            a: 'They are on the same seafront of Lo Pagán; the marina is the harbour and leisure part, next to the park.',
+            a: 'The marina is on the south quay of San Pedro’s Mediterranean harbour. Lo Pagán harbour faces the Mar Menor.',
           },
           {
             q: 'Can you eat well at the marina?',
@@ -1581,7 +1581,7 @@ export const TOPICS: Topic[] = [
           },
           {
             q: 'From here do you reach the mud baths?',
-            a: 'Yes, on foot or by bike along the seafront; the mud area is on the Lo Pagán Mar Menor shore.',
+            a: 'Use the mud baths map to reach the entrance by the Quintín windmill on the Lo Pagán waterfront.',
           },
         ],
       },
@@ -1820,7 +1820,7 @@ export const TOPICS: Topic[] = [
       'Terrazas y bares en la Marina de las Salinas: ambiente, tipo de cocina y cómo volver por la noche.',
     content: {
       es: {
-        metaTitle: 'Terrazas y bares en la Marina de las Salinas (Lo Pagán)',
+        metaTitle: 'Terrazas y bares en la Marina de las Salinas (San Pedro del Pinatar)',
         metaDescription:
           'Guía de terrazas y bares de la marina: ambiente, tipo de cocina y transporte nocturno.',
         h1: 'Terrazas y bares en la Marina de las Salinas',
@@ -1880,7 +1880,7 @@ export const TOPICS: Topic[] = [
           'Información del restaurante MardeSal en la marina de San Pedro del Pinatar: ubicación, cocina y cómo reservar.',
         h1: 'Restaurante MardeSal',
         intro:
-          'MardeSal es uno de los restaurantes situados en la Marina de las Salinas, en el frente de Lo Pagán. Aparece en los directorios de hostelería locales de la zona portuaria.',
+          'MardeSal es uno de los restaurantes situados en la Marina de las Salinas, en el muelle sur de San Pedro. Aparece en los directorios de hostelería locales de la zona portuaria.',
         sections: [
           {
             heading: 'Dónde está',
@@ -1907,7 +1907,7 @@ export const TOPICS: Topic[] = [
         faq: [
           {
             q: '¿Está en la marina o en el pueblo?',
-            a: 'Está en el entorno de la Marina de las Salinas, en Lo Pagán, no en el casco urbano del pueblo.',
+            a: 'Está en el entorno de la Marina de las Salinas, en el muelle sur de San Pedro.',
           },
           {
             q: '¿Se puede reservar?',
@@ -1935,7 +1935,7 @@ export const TOPICS: Topic[] = [
           'Información de La Isla Restaurante en la marina de San Pedro del Pinatar: ubicación, propuesta y reserva.',
         h1: 'La Isla Restaurante',
         intro:
-          'La Isla es un restaurante ubicado en el frente de la Marina de las Salinas, en Lo Pagán. Lo incluimos como referencia geográfica de la oferta hostelera del puerto.',
+          'La Isla es un restaurante ubicado en el frente mediterráneo de la Marina de las Salinas. Lo incluimos como referencia geográfica de la oferta hostelera del puerto.',
         sections: [
           {
             heading: 'Ubicación en el puerto',
@@ -2278,7 +2278,7 @@ export const TOPICS: Topic[] = [
             heading: 'Dónde están',
             body: [
               "Se encuentran en la ribera del Mar Menor, en el entorno de Lo Pagán, señalizados como zona de lodo.",
-              'Desde la marina y el paseo se llega a pie o en bici en pocos minutos.',
+              'Desde el paseo de Lo Pagán, sigue la ribera hacia el Molino de Quintín. El acceso a Las Charcas está junto al molino.',
             ],
           },
           {
@@ -2492,20 +2492,20 @@ export const TOPICS: Topic[] = [
           'Información de la Casa del Reloj en San Pedro del Pinatar: historia, uso actual y cómo visitarla.',
         h1: 'Casa del Reloj',
         intro:
-          'La Casa del Reloj es un edificio con interés histórico en San Pedro del Pinatar, ligado a la memoria del pueblo pesquero y salinero. Su nombre evoca el reloj que presidía la vida local.',
+          'La Casa del Reloj es la antigua Finca de San Sebastián, en la avenida Doctor Artero Guirao. Su nombre viene del reloj situado en la fachada principal.',
         sections: [
           {
             heading: 'Historia del edificio',
             body: [
-              'Forma parte del patrimonio civil del municipio y recuerda la época en que la vida giraba en torno a la sal y a la pesca.',
-              'Los detalles concretos de su construcción y uso convienen confirmarlos en las fuentes locales del Ayuntamiento.',
+              'El arquitecto murciano Pedro Cerdán la proyectó para la familia Spottorno Servet.',
+              'Desde la calle puedes distinguir los tejados inclinados, las buhardillas y el reloj de la fachada.',
             ],
           },
           {
             heading: 'Uso actual',
             body: [
-              "Según la época, el edificio ha albergado distintos usos culturales o administrativos del pueblo.",
-              'No damos por hecho un acceso interior abierto; infórmate antes si tu interés es entrar.',
+              "La ficha de Turismo Región de Murcia indica que el edificio está cerrado temporalmente.",
+              'Haz la parada desde la avenida para ver el exterior.',
             ],
           },
           {
@@ -2519,7 +2519,7 @@ export const TOPICS: Topic[] = [
         faq: [
           {
             q: '¿Se puede visitar por dentro?',
-            a: 'Depende del uso actual y de la programación; confírmalo con el Ayuntamiento antes de ir.',
+            a: 'Durante el cierre indicado, plantea una visita exterior desde la avenida.',
           },
           {
             q: '¿Está en el parque?',

@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "centro-de-visitantes",
+    "name": "Centro de visitantes Las Salinas",
+    "area": "park",
+    "kind": "museum",
+    "source": "https://www.turismoregiondemurcia.es/es/centro_de_interpretacion/centro-de-visitantes-las-salinas-387/",
+    "image": "/nearby/centro-de-visitantes.jpg",
+    "address": "Avenida del Puerto, 317–321"
+  },
+  {
+    "slug": "cerca/playa-la-puntica",
+    "name": "Playa de La Puntica",
+    "area": "pedro",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-la-puntica-664/",
+    "image": "/nearby/playa-la-puntica.jpg",
+    "length": 520
+  },
+  {
+    "slug": "cerca/playa-villananitos",
+    "name": "Playa de Villananitos",
+    "area": "pedro",
+    "kind": "lagoon",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-villananitos-681/",
+    "image": "/nearby/playa-villananitos.jpg",
+    "length": 840
+  },
+  {
+    "slug": "playas/punta-de-algas",
+    "name": "Playa de Punta de Algas",
+    "area": "park",
+    "kind": "sea",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-punta-de-algas-(playas-de-la-llana)-544/",
+    "image": "/nearby/punta-de-algas.jpg",
+    "length": 1260
+  },
+  {
+    "slug": "playas/barraca-quemada",
+    "name": "Playa de Barraca Quemada",
+    "area": "park",
+    "kind": "sea",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-barraca-quemada-(playas-de-la-llana)-545/",
+    "image": "/nearby/barraca-quemada.jpg",
+    "length": 700
+  },
+  {
+    "slug": "playas/la-llana",
+    "name": "Playa de Las Salinas",
+    "area": "park",
+    "kind": "sea",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-las-salinas-(playas-de-la-llana)-665/",
+    "image": "/nearby/la-llana.jpg",
+    "length": 1200
+  },
+  {
+    "slug": "playas/torre-derribada",
+    "name": "Playa de Torre Derribada",
+    "area": "park",
+    "kind": "sea",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-torre-derribada-546/",
+    "image": "/nearby/torre-derribada.jpg",
+    "length": 2210
+  },
+  {
+    "slug": "cerca/museo-baron-de-benifayo",
+    "name": "Museo Municipal Palacio Barón de Benifayó",
+    "area": "pedro",
+    "kind": "museum",
+    "source": "https://www.turismoregiondemurcia.es/es/museo/museo-municipal-palacio-baron-de-benifayo-128/",
+    "image": "/nearby/museo-baron-de-benifayo.jpg",
+    "address": "Avenida de Orihuela, s/n"
+  },
+  {
+    "slug": "cerca/casa-del-reloj",
+    "name": "Finca de San Sebastián o Casa del Reloj",
+    "area": "pedro",
+    "kind": "closed",
+    "source": "https://www.turismoregiondemurcia.es/es/monumento/finca-de-san-sebastian-o-casa-del-reloj-353/",
+    "image": "/nearby/casa-del-reloj.jpg",
+    "address": "Avenida Doctor Artero Guirao, 1"
+  },
+  {
+    "slug": "cerca/banos-de-lodo",
+    "name": "Baños de Lodo",
+    "address": "Las Charcas, junto al Molino de Quintín",
+    "area": "park",
+    "kind": "outdoor",
+    "source": "https://www.turismoregiondemurcia.es/es/lugar_de_interes/ba%C3%B1os-de-lodo-5116/",
+    "image": "/nearby/banos-de-lodo.jpg"
+  },
+  {
+    "slug": "marina-de-las-salinas",
+    "name": "Puerto Deportivo Marina de las Salinas",
+    "address": "Puerto de San Pedro, Muelle Sur",
+    "area": "pedro",
+    "kind": "outdoor",
+    "source": "https://www.turismoregiondemurcia.es/es/puerto_deportivo/puerto-deportivo-marina-de-las-salinas-1287/",
+    "image": "/nearby/marina-de-las-salinas.jpg"
+  },
+  {
+    "slug": "rutas/entre-molinos",
+    "name": "Paseo entre Molinos Salineros",
+    "address": "Paseo de la Mota, Molino de Quintín",
+    "area": "park",
+    "kind": "outdoor",
+    "source": "https://www.turismoregiondemurcia.es/es/playa/playa-de-la-mota-682/",
+    "image": "/nearby/entre-molinos.jpg"
+  }
+]

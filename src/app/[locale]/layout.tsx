@@ -6,7 +6,7 @@ import { routing } from '@/i18n/routing';
 import type { Metadata, Viewport } from 'next';
 import { siteConfig } from '@/config/site';
 
-const { baseUrl, attraction, location, mapsUrl, govtTourismUrl, heroImage } = siteConfig;
+const { baseUrl, attraction, location, heroImage } = siteConfig;
 
 export const viewport: Viewport = {
   themeColor: [
@@ -92,49 +92,6 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
   const messages = await getMessages();
 
-  // 1) 结构化数据：TouristAttraction（含 @id 与 image）
-  const attractionJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'TouristAttraction',
-    '@id': `${baseUrl}/#attraction`,
-    name: attraction.fullName,
-    alternateName: [attraction.shortName, `${location.city} ${attraction.fullName}`],
-    description: messages.meta.description,
-    url: baseUrl,
-    image: [`${baseUrl}${heroImage}`],
-    isAccessibleForFree: true,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: attraction.fullName,
-      addressLocality: location.city,
-      addressRegion: location.region,
-      postalCode: location.postalCode,
-      addressCountry: location.countryCode,
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: location.latitude,
-      longitude: location.longitude,
-    },
-    hasMap: mapsUrl,
-    sameAs: [mapsUrl, govtTourismUrl],
-  };
-
-  // 2) 结构化数据：FAQPage（与正文 FAQ 区块一一对应）
-  const faqItems = ((messages as any)?.faq?.items || []) as Array<{ q: string; a: string }>;
-  const faqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqItems.map((item) => ({
-      '@type': 'Question',
-      name: item.q,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.a,
-      },
-    })),
-  };
-
   return (
     <html lang={locale === 'es' ? 'es' : locale === 'zh' ? 'zh-CN' : 'en'} suppressHydrationWarning>
       <head>
@@ -144,14 +101,6 @@ export default async function LocaleLayout({
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
         <meta name="apple-mobile-web-app-title" content={attraction.shortName} />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(attractionJsonLd) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-        />
         <script
           dangerouslySetInnerHTML={{
             __html: `

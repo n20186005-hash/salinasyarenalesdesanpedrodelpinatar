@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { SITE_URL } from '@/config/site';
+import { nearbyPlaces } from '@/data/places';
 import { TOPICS } from '@/data/topics';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -48,6 +49,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       for (const loc of available) languages[loc] = `${SITE_URL}/${loc}/${slug}`;
       languages['x-default'] = `${SITE_URL}/es/${slug}`;
       entries.push({ url, alternates: { languages } });
+    }
+  }
+
+  for (const slug of ['cerca', ...nearbyPlaces.map((place) => place.slug)]) {
+    const languages = Object.fromEntries(locales.map((locale) => [locale, `${SITE_URL}/${locale}/${slug}`]));
+    languages['x-default'] = languages.es;
+    for (const locale of locales) {
+      entries.push({ url: languages[locale], alternates: { languages } });
     }
   }
 

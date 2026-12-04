@@ -11,7 +11,7 @@
 export const siteConfig = {
   // {{DOMAIN_NAME}}
   domain: 'salinasyarenalesdesanpedrodelpinatar.com',
-  baseUrl: 'https://salinasyarenalesdesanpedrodelpinatar.com',
+  baseUrl: 'https://www.salinasyarenalesdesanpedrodelpinatar.com',
 
   // 实体绑定
   attraction: {

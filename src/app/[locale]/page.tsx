@@ -1,5 +1,6 @@
-import { setRequestLocale } from 'next-intl/server';
+import { getMessages, setRequestLocale } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
+import { siteConfig } from '@/config/site';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -32,6 +33,51 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const messages = await getMessages();
+  const { baseUrl, attraction, location, mapsUrl, govtTourismUrl, heroImage } = siteConfig;
+
+  // 1) 结构化数据：TouristAttraction（含 @id 与 image）
+  const attractionJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'TouristAttraction',
+    '@id': `${baseUrl}/#attraction`,
+    name: attraction.fullName,
+    alternateName: [attraction.shortName, `${location.city} ${attraction.fullName}`],
+    description: messages.meta.description,
+    url: baseUrl,
+    image: [`${baseUrl}${heroImage}`],
+    isAccessibleForFree: true,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: attraction.fullName,
+      addressLocality: location.city,
+      addressRegion: location.region,
+      postalCode: location.postalCode,
+      addressCountry: location.countryCode,
+    },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: location.latitude,
+      longitude: location.longitude,
+    },
+    hasMap: mapsUrl,
+    sameAs: [mapsUrl, govtTourismUrl],
+  };
+
+  // 2) 结构化数据：FAQPage（与正文 FAQ 区块一一对应）
+  const faqItems = ((messages.faq as { items?: unknown })?.items || []) as Array<{ q: string; a: string }>;
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqItems.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.a,
+      },
+    })),
+  };
 
   return (
     <>
@@ -61,6 +107,8 @@ export default async function HomePage({
         <MapEmbed />
       </main>
       <Footer />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(attractionJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
     </>
   );
 }
