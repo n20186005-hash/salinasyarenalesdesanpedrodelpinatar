@@ -2,12 +2,22 @@ import Link from 'next/link';
 import type { Locale } from '@/i18n/routing';
 import { placeLabels } from '@/data/place-labels';
 import { nearbyPlaces, placeLocation, type NearbyPlace } from '@/data/places';
+import { guideSections, nearbyAdmission } from '@/data/nearby-practical';
 import { placeManagement } from '@/data/place-management';
 import { placeTravel, placeVisit } from '@/data/place-visit';
 import { SITE_URL } from '@/config/site';
 import Header from './Header';
 import Footer from './Footer';
-import { PlaceFacts, PlaceLinks, PlacePhoto } from './PlaceDetails';
+import { PlacePhoto } from './PlaceDetails';
+
+function Fact({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <tr className="border-b" style={{ borderColor: 'var(--border-color)' }}>
+      <th scope="row" className="w-1/3 px-2 py-3 align-top font-semibold sm:px-4">{label}</th>
+      <td className="px-2 py-3 align-top sm:px-4">{children}</td>
+    </tr>
+  );
+}
 
 const groupNames = {
   pedro: 'San Pedro del Pinatar',
@@ -65,15 +75,19 @@ export function NearbyDetail({ place, locale }: { place: NearbyPlace; locale: Lo
   const { access, advice, photo } = placeVisit(place, locale);
   const { directions, stay } = placeTravel(place, locale);
   const management = placeManagement(place, locale);
+  const sections = guideSections[locale];
+  const { hours, fee, source } = nearbyAdmission(place, locale);
   const text = {
-    es: { about: `Sobre ${copy.title}`, detail: 'Qué observar', contact: 'Información sobre la gestión', map: `Mapa de ${copy.title}`, location: 'Punto en el mapa' },
-    en: { about: `About ${copy.title}`, detail: 'What to look for', contact: 'Management information', map: `Map of ${copy.title}`, location: 'Map coordinates' },
-    zh: { about: `关于${copy.title}`, detail: '景观与观察重点', contact: '查看管理与参观信息', map: `在地图上查看${copy.title}`, location: '位置坐标' },
+    es: { about: `Sobre ${copy.title}`, contact: 'Información sobre la gestión', map: `Mapa de ${copy.title}`, location: 'Punto en el mapa' },
+    en: { about: `About ${copy.title}`, contact: 'Management information', map: `Map of ${copy.title}`, location: 'Map coordinates' },
+    zh: { about: `关于${copy.title}`, contact: '查看管理与参观信息', map: `在地图上查看${copy.title}`, location: '位置坐标' },
   }[locale];
   const others = nearbyPlaces.filter((other) => other.area === place.area && other.slug !== place.slug);
   const next = nearbyPlaces.find((other) => other.slug === `cerca/${paired[place.slug.split('/')[1]]}`) ?? others[0];
   const faq = [
-    [labels.accessQ, access],
+    [labels.accessQ, hours],
+    [sections.feeQ, fee],
+    [sections.approachQ, copy.approach],
     [labels.transportQ, directions],
     [labels.seeQ, copy.walk],
     [labels.combineQ, next.copy[locale].title],
@@ -123,32 +137,79 @@ export function NearbyDetail({ place, locale }: { place: NearbyPlace; locale: Lo
           <header>
             <h1 className="font-display text-4xl font-bold leading-tight">{copy.title}</h1>
             <p className="mt-3 max-w-3xl text-lg" style={{ color: 'var(--text-secondary)' }}>{copy.intro}</p>
-            <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+            <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
               <a className="underline" href={map}>{text.map}</a>
-              <a className="underline" href="#visitor-reviews">{labels.reviews}</a>
-              <a className="underline" href="#practical">{labels.access}</a>
+              <a className="underline" href="#visitor-reviews">{sections.ratings}</a>
+              <a className="underline" href="#opening-hours">{sections.hours}</a>
             </div>
+            <p className="mt-3 text-sm">{hours}</p>
           </header>
+
+          <div className="mt-8 space-y-7">
+            <section>
+              <h2 className="mb-2 text-2xl font-semibold">{sections.explore}</h2>
+              <p>{copy.experience}</p>
+            </section>
+            <section>
+              <h2 className="mb-2 text-2xl font-semibold">{sections.tips}</h2>
+              <p>{access}</p>
+            </section>
+            <section>
+              <h2 className="mb-2 text-2xl font-semibold">{sections.highlights}</h2>
+              <p>{copy.walk}</p>
+            </section>
+          </div>
+
           <section id="about-place" className="mt-8 scroll-mt-20 rounded-xl border p-5 sm:p-6" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
             <h2 className="mb-3 font-display text-2xl font-semibold">{text.about}</h2>
             <p>{management.text}</p>
             <p className="mt-3">{copy.history}</p>
             <a className="mt-3 inline-block text-sm underline" href={management.url}>{text.contact}</a>
           </section>
-          <div id="practical" className="scroll-mt-20"><PlaceFacts place={place} locale={locale} withContact={false} /></div>
+
+          <section id="practical" className="mt-8 scroll-mt-20 overflow-x-auto">
+            <h2 id="place-facts" className="mb-3 text-2xl font-semibold">{labels.basics}</h2>
+            <table aria-labelledby="place-facts" className="w-full border-collapse text-left">
+              <tbody>
+                <Fact label={sections.name}>{place.name}</Fact>
+                <Fact label={sections.type}>{sections.kinds[place.kind]}</Fact>
+                <Fact label={sections.country}>{sections.countryName}</Fact>
+                <Fact label={labels.address}><a className="underline" href={map}>{address}</a></Fact>
+                <Fact label={sections.arrival}>{place.arrival}</Fact>
+                {place.length && <Fact label={labels.length}>{new Intl.NumberFormat(locale, { style: 'unit', unit: 'meter' }).format(place.length)}</Fact>}
+                {place.geo && <Fact label={text.location}>{place.geo.latitude}, {place.geo.longitude}</Fact>}
+              </tbody>
+            </table>
+            <p className="mt-3 text-sm"><a className="underline" href={source}>{labels.source}</a></p>
+          </section>
           <PlacePhoto place={place} locale={locale} title={copy.title} />
-          <div className="mt-8 space-y-7">
+
+          <div className="mt-8 space-y-8">
+            <section id="opening-hours" className="scroll-mt-20">
+              <h2 className="mb-2 text-2xl font-semibold">{sections.hours}</h2>
+              <p>{hours}</p>
+              <a className="mt-2 inline-block text-sm underline" href={source}>{labels.source}</a>
+            </section>
+            <section id="admission-fees">
+              <h2 className="mb-2 text-2xl font-semibold">{sections.fee}</h2>
+              <p>{fee}</p>
+            </section>
+            <section id="getting-there">
+              <h2 className="mb-2 text-2xl font-semibold">{sections.gettingThere}</h2>
+              <p>{directions}</p>
+              <p className="mt-2">{copy.approach}</p>
+            </section>
             <section>
-              <h2 className="mb-2 text-2xl font-semibold">{text.detail}</h2>
+              <h2 className="mb-2 text-2xl font-semibold">{sections.details}</h2>
               <p>{copy.observation}</p>
             </section>
             <section>
               <h2 className="mb-2 text-2xl font-semibold">{labels.route}</h2>
               <ol className="list-decimal space-y-2 pl-6">
-                <li>{directions} <a className="underline" href={map}>{text.map}</a></li>
+                <li><a className="underline" href={map}>{place.arrival}</a></li>
                 <li>{copy.walk}</li>
+                <li>{labels.next} · <Link className="underline" href={`/${locale}/${next.slug}`}>{next.copy[locale].title}</Link></li>
               </ol>
-              <p className="mt-3">{labels.next} · <Link className="underline" href={`/${locale}/${next.slug}`}>{next.copy[locale].title}</Link></p>
             </section>
             <section>
               <h2 className="mb-2 text-2xl font-semibold">{labels.advice}</h2>
@@ -162,10 +223,15 @@ export function NearbyDetail({ place, locale }: { place: NearbyPlace; locale: Lo
               <h2 className="mb-2 text-2xl font-semibold">{labels.stay}</h2>
               <p>{stay}</p>
             </section>
-          </div>
-          <div id="visitor-reviews" className="scroll-mt-20">
-            <PlaceLinks place={place} locale={locale} mapLabel={text.map} />
-            {place.geo && <p className="mt-3 text-sm">{text.location} · {place.geo.latitude}, {place.geo.longitude}</p>}
+            <section id="visitor-reviews" className="scroll-mt-20">
+              <h2 className="mb-2 text-2xl font-semibold">{labels.reviews}</h2>
+              <a className="underline" href={map}>{labels.readReviews}</a>
+            </section>
+            <section aria-label={sections.navigation}>
+              <h2 className="mb-2 text-2xl font-semibold">{sections.navigation}</h2>
+              <p>{address}</p>
+              <p className="mt-2"><a className="underline" href={map}>{text.map}</a></p>
+            </section>
           </div>
           <section className="mt-10">
             <h2 className="mb-3 text-2xl font-semibold">{labels.faq}</h2>

@@ -20,6 +20,8 @@ type Copy = {
   observation: string;
   question: string;
   answer: string;
+  approach: string;
+  experience: string;
 };
 export type Place = {
   slug: string;
@@ -33,7 +35,7 @@ export type Place = {
   image: string;
   additionalImage?: string;
 };
-export type NearbyPlace = Place & { copy: Record<Locale, Copy> };
+export type NearbyPlace = Place & { arrival: string; copy: Record<Locale, Copy> };
 
 export const nearbyPlaces = nearby as NearbyPlace[];
 export const topicPlaces = legacy as Place[];
