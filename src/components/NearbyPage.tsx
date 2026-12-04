@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { Locale } from '@/i18n/routing';
 import { placeLabels } from '@/data/place-labels';
 import { nearbyPlaces, placeLocation, type NearbyPlace } from '@/data/places';
+import { placeManagement } from '@/data/place-management';
 import { placeTravel, placeVisit } from '@/data/place-visit';
 import { SITE_URL } from '@/config/site';
 import Header from './Header';
@@ -63,6 +64,12 @@ export function NearbyDetail({ place, locale }: { place: NearbyPlace; locale: Lo
   const { address, map, municipality } = placeLocation(place);
   const { access, advice, photo } = placeVisit(place, locale);
   const { directions, stay } = placeTravel(place, locale);
+  const management = placeManagement(place, locale);
+  const text = {
+    es: { about: `Sobre ${copy.title}`, detail: 'Qué observar', contact: 'Información sobre la gestión', map: `Mapa de ${copy.title}`, location: 'Punto en el mapa' },
+    en: { about: `About ${copy.title}`, detail: 'What to look for', contact: 'Management information', map: `Map of ${copy.title}`, location: 'Map coordinates' },
+    zh: { about: `关于${copy.title}`, detail: '景观与观察重点', contact: '查看管理与参观信息', map: `在地图上查看${copy.title}`, location: '位置坐标' },
+  }[locale];
   const others = nearbyPlaces.filter((other) => other.area === place.area && other.slug !== place.slug);
   const next = nearbyPlaces.find((other) => other.slug === `cerca/${paired[place.slug.split('/')[1]]}`) ?? others[0];
   const faq = [
@@ -71,6 +78,7 @@ export function NearbyDetail({ place, locale }: { place: NearbyPlace; locale: Lo
     [labels.seeQ, copy.walk],
     [labels.combineQ, next.copy[locale].title],
     [labels.photoQ, photo],
+    [copy.question, copy.answer],
   ];
   const path = `/${locale}/${place.slug}`;
   const schema = {
@@ -82,9 +90,10 @@ export function NearbyDetail({ place, locale }: { place: NearbyPlace; locale: Lo
         name: copy.title,
         alternateName: place.name,
         description: copy.intro,
-        image: `${SITE_URL}${place.image}`,
+        image: [place.image, place.additionalImage].filter(Boolean).map((image) => `${SITE_URL}${image}`),
         url: `${SITE_URL}${path}`,
         hasMap: map,
+        ...(place.geo && { geo: { '@type': 'GeoCoordinates', ...place.geo } }),
         address: {
           '@type': 'PostalAddress',
           ...(place.address ? { streetAddress: place.address } : {}),
@@ -115,21 +124,31 @@ export function NearbyDetail({ place, locale }: { place: NearbyPlace; locale: Lo
             <h1 className="font-display text-4xl font-bold leading-tight">{copy.title}</h1>
             <p className="mt-3 max-w-3xl text-lg" style={{ color: 'var(--text-secondary)' }}>{copy.intro}</p>
             <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
-              <a className="underline" href={map}>{labels.map}</a>
+              <a className="underline" href={map}>{text.map}</a>
               <a className="underline" href="#visitor-reviews">{labels.reviews}</a>
               <a className="underline" href="#practical">{labels.access}</a>
             </div>
           </header>
-          <div id="practical" className="scroll-mt-20"><PlaceFacts place={place} locale={locale} /></div>
+          <section id="about-place" className="mt-8 scroll-mt-20 rounded-xl border p-5 sm:p-6" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
+            <h2 className="mb-3 font-display text-2xl font-semibold">{text.about}</h2>
+            <p>{management.text}</p>
+            <p className="mt-3">{copy.history}</p>
+            <a className="mt-3 inline-block text-sm underline" href={management.url}>{text.contact}</a>
+          </section>
+          <div id="practical" className="scroll-mt-20"><PlaceFacts place={place} locale={locale} withContact={false} /></div>
           <PlacePhoto place={place} locale={locale} title={copy.title} />
           <div className="mt-8 space-y-7">
             <section>
+              <h2 className="mb-2 text-2xl font-semibold">{text.detail}</h2>
+              <p>{copy.observation}</p>
+            </section>
+            <section>
               <h2 className="mb-2 text-2xl font-semibold">{labels.route}</h2>
               <ol className="list-decimal space-y-2 pl-6">
-                <li><a className="underline" href={map}>{address}</a></li>
+                <li>{directions} <a className="underline" href={map}>{text.map}</a></li>
                 <li>{copy.walk}</li>
-                <li><Link className="underline" href={`/${locale}/${next.slug}`}>{next.copy[locale].title}</Link></li>
               </ol>
+              <p className="mt-3">{labels.next} · <Link className="underline" href={`/${locale}/${next.slug}`}>{next.copy[locale].title}</Link></p>
             </section>
             <section>
               <h2 className="mb-2 text-2xl font-semibold">{labels.advice}</h2>
@@ -144,7 +163,10 @@ export function NearbyDetail({ place, locale }: { place: NearbyPlace; locale: Lo
               <p>{stay}</p>
             </section>
           </div>
-          <div id="visitor-reviews" className="scroll-mt-20"><PlaceLinks place={place} locale={locale} /></div>
+          <div id="visitor-reviews" className="scroll-mt-20">
+            <PlaceLinks place={place} locale={locale} mapLabel={text.map} />
+            {place.geo && <p className="mt-3 text-sm">{text.location} · {place.geo.latitude}, {place.geo.longitude}</p>}
+          </div>
           <section className="mt-10">
             <h2 className="mb-3 text-2xl font-semibold">{labels.faq}</h2>
             <div className="divide-y rounded-lg border" style={{ borderColor: 'var(--border-color)' }}>

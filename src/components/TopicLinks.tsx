@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
+import { nearbyPlaces } from '@/data/places';
 import { placeLabels } from '@/data/place-labels';
 import type { Locale } from '@/i18n/routing';
 import {
@@ -7,6 +8,11 @@ import {
   topicsByCategory,
   type Topic,
 } from '@/data/topics';
+
+const featuredPlaces = nearbyPlaces.filter(({ slug }) =>
+  ['cerca/playa-el-mojon', 'cerca/balneario-de-los-viudes', 'cerca/museo-historia-local-san-javier',
+    'cerca/playa-de-la-concha', 'cerca/playa-la-veneziola'].includes(slug),
+);
 
 function hrefFor(topic: Topic, locale: Locale) {
   return `/${locale}/${topic.slug}`;
@@ -26,9 +32,22 @@ export default async function TopicLinks({ locale }: { locale: Locale }) {
           {t('topicLinksSubtitle')}
         </p>
 
-        <p className="mb-8 text-center">
-          <Link href={`/${locale}/cerca`} className="inline-block rounded-full border px-5 py-2 font-semibold hover:underline">{placeLabels[locale].nearby}</Link>
-        </p>
+        <section className="mb-10" aria-labelledby="nearby-guides-title">
+          <div className="mb-4 flex flex-wrap items-baseline justify-between gap-3">
+            <h3 id="nearby-guides-title" className="text-xl font-semibold">{placeLabels[locale].nearby}</h3>
+            <Link href={`/${locale}/cerca`} className="font-semibold underline">
+              {{ es: 'Ver todos los lugares', en: 'See all nearby places', zh: '查看全部周边景点' }[locale]}
+            </Link>
+          </div>
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {featuredPlaces.map(({ slug, copy }) => (
+              <li key={slug} className="rounded-lg border bg-card p-4">
+                <Link href={`/${locale}/${slug}`} className="font-semibold hover:underline">{copy[locale].title}</Link>
+                <p className="mt-1 text-sm text-muted-foreground">{copy[locale].intro}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
         <div className="space-y-10">
           {TOPIC_CATEGORIES.map((cat) => {
             const topics = grouped[cat.id];

@@ -12,7 +12,15 @@ const areas = {
 } as const;
 
 type Kind = 'sea' | 'lagoon' | 'nature' | 'museum' | 'church' | 'outdoor' | 'hotel' | 'closed';
-type Copy = { title: string; intro: string; walk: string };
+type Copy = {
+  title: string;
+  intro: string;
+  walk: string;
+  history: string;
+  observation: string;
+  question: string;
+  answer: string;
+};
 export type Place = {
   slug: string;
   name: string;
@@ -20,8 +28,10 @@ export type Place = {
   kind: Kind;
   address?: string;
   length?: number;
+  geo?: { latitude: number; longitude: number };
   source: string;
   image: string;
+  additionalImage?: string;
 };
 export type NearbyPlace = Place & { copy: Record<Locale, Copy> };
 

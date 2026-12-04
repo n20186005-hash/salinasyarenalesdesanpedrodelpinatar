@@ -11,18 +11,34 @@
       "es": {
         "title": "Playa de El Mojón",
         "intro": "En el borde del parque regional, El Mojón pasa del paseo de la población a una costa de arena fina frente al Mediterráneo.",
-        "walk": "Entra desde El Mojón y camina hacia el límite del parque; en el regreso, encuadra el cambio de la costa natural al paseo."
+        "walk": "Entra desde El Mojón y camina hacia el límite del parque; en el regreso, encuadra el cambio de la costa natural al paseo.",
+        "history": "El Mojón muestra la transición entre el litoral urbanizado y las dunas del parque regional.",
+        "observation": "Desde el paseo, mira cómo cambia el perfil de la costa hacia el espacio protegido.",
+        "question": "¿Por dónde empiezo si quiero ver el borde del parque?",
+        "answer": "Empieza en el paseo de El Mojón y sigue hacia el lado de las salinas por los accesos habilitados."
       },
       "en": {
         "title": "El Mojón Beach",
         "intro": "At the edge of the regional park, El Mojón leads from the village promenade to a fine-sand Mediterranean shore.",
-        "walk": "Start in El Mojón and walk toward the park boundary. On your way back, frame the transition from natural shoreline to promenade."
+        "walk": "Start in El Mojón and walk toward the park boundary. On your way back, frame the transition from natural shoreline to promenade.",
+        "history": "El Mojón marks the transition between the built-up seafront and the dunes of the regional park.",
+        "observation": "Look along the promenade for the change in the shoreline toward the protected area.",
+        "question": "Where should I start to see the edge of the park?",
+        "answer": "Start on the El Mojón promenade and follow the designated access points toward the salt pans."
       },
       "zh": {
         "title": "莫洪海滩",
         "intro": "莫洪紧邻区域公园，从镇上的海滨步道可走到面朝地中海的细沙滩。",
-        "walk": "从莫洪镇入场，沿岸走向公园边界。回程可拍自然岸线过渡到海滨步道的画面。"
+        "walk": "从莫洪镇入场，沿岸走向公园边界。回程可拍自然岸线过渡到海滨步道的画面。",
+        "history": "莫洪是城镇海岸和区域公园沙丘的交界。",
+        "observation": "站在海滨步道望向保护区，能看清房屋与沙丘之间的岸线变化。",
+        "question": "想看保护区边缘，从哪里开始走？",
+        "answer": "从莫洪海滨步道出发，走有标识的通道，向盐田一侧前进。"
       }
+    },
+    "geo": {
+      "latitude": 37.845245,
+      "longitude": -0.762744
     }
   },
   {
@@ -37,19 +53,36 @@
       "es": {
         "title": "Colección Museo del Mar",
         "intro": "La cofradía de pescadores reúne maquetas de artes del Mar Menor, nudos marineros y conchas en el Hogar del Pescador.",
-        "walk": "Busca primero la maqueta de las encañizadas y después observa los nudos; ambas piezas ayudan a entender el trabajo detrás de la pesca local."
+        "walk": "Busca primero la maqueta de las encañizadas y después observa los nudos; ambas piezas ayudan a entender el trabajo detrás de la pesca local.",
+        "history": "El Hogar del Pescador da contexto a las artes de pesca de la laguna y al trabajo de la cofradía.",
+        "observation": "Compara la maqueta de las encañizadas con los nudos: una explica el sistema y los otros muestran el trabajo manual.",
+        "question": "¿Qué pieza ayuda a entender las encañizadas?",
+        "answer": "Empieza por la maqueta de la trampa de pesca y sigue el recorrido que harían los peces entre los canales."
       },
       "en": {
         "title": "Maritime Museum Collection",
         "intro": "The fishing guild displays models of Mar Menor fishing gear, maritime knots and shells in the old fishermen’s hall.",
-        "walk": "Start with the reed-trap model and then look at the knots. Together they show the work behind local fishing."
+        "walk": "Start with the reed-trap model and then look at the knots. Together they show the work behind local fishing.",
+        "history": "The Fishermen’s Hall puts the lagoon’s fishing techniques in the context of the local guild.",
+        "observation": "Compare the reed-trap model with the knots to see the difference between the fishing system and the work done by hand.",
+        "question": "Which exhibit explains the reed traps?",
+        "answer": "Start with the model and trace how fish would move through the channels."
       },
       "zh": {
         "title": "海洋博物馆藏品展",
         "intro": "渔民行会在渔民之家展出小海传统渔具模型、船用绳结和贝壳。",
-        "walk": "先找传统芦苇渔栅模型，再看绳结，便于理解当地捕鱼的工序。"
+        "walk": "先找传统芦苇渔栅模型，再看绳结，便于理解当地捕鱼的工序。",
+        "history": "渔民之家把潟湖渔法与当地渔民行会的工作联系起来。",
+        "observation": "把芦苇鱼栅模型和绳结展品放在一起看，能分别理解捕鱼装置和手工操作。",
+        "question": "想弄懂传统鱼栅，先看哪件展品？",
+        "answer": "从鱼栅模型看起，顺着通道追踪鱼群进入装置的路径。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.834362,
+      "longitude": -0.791493
+    },
+    "additionalImage": "/nearby/museo-del-mar-2.jpg"
   },
   {
     "slug": "cerca/playa-de-colon",
@@ -63,19 +96,37 @@
       "es": {
         "title": "Playa de Colón",
         "intro": "Un kilómetro de arena y paseo urbano da espacio para alternar playa y caminata en Santiago de la Ribera.",
-        "walk": "Baja al paseo Colón y recorre un tramo antes de escoger dónde instalarte; guarda la vista longitudinal del arenal para la vuelta."
+        "walk": "Baja al paseo Colón y recorre un tramo antes de escoger dónde instalarte; guarda la vista longitudinal del arenal para la vuelta.",
+        "history": "El paseo Colón forma parte de la ribera urbana donde los balnearios tradicionales acercaban el baño a la población.",
+        "observation": "Desde el paseo se leen juntos el arenal, la línea de agua y el perfil del balneario de los Viudes.",
+        "question": "¿Cómo combino playa y patrimonio?",
+        "answer": "Recorre el paseo hasta los Viudes y regresa por el mismo frente marítimo."
       },
       "en": {
         "title": "Colón Beach",
         "intro": "A kilometre of sand and urban promenade gives you room to alternate beach time and walking in Santiago de la Ribera.",
-        "walk": "Join Paseo Colón and walk a little before picking a spot. Save the long view down the beach for the return."
+        "walk": "Join Paseo Colón and walk a little before picking a spot. Save the long view down the beach for the return.",
+        "history": "Paseo Colón is part of the urban shoreline where traditional bathing pavilions brought the town out to the water.",
+        "observation": "Look along the promenade to see the sand, waterline and Los Viudes pavilion in one view.",
+        "question": "How can I combine a beach walk with a heritage stop?",
+        "answer": "Follow the promenade to Los Viudes, then return along the waterfront."
       },
       "zh": {
         "title": "哥伦海滩",
         "intro": "在圣地亚哥德拉里韦拉，约一公里的沙滩和城市步道适合边走边玩水。",
-        "walk": "先上哥伦步道，走一段再选休息点。回程可沿沙滩长轴取景。"
+        "walk": "先上哥伦步道，走一段再选休息点。回程可沿沙滩长轴取景。",
+        "history": "哥伦步道所在的城镇岸线保留着小海传统浴场的记忆。",
+        "observation": "沿步道斜望，可把沙滩、水线和比乌德斯浴场平台纳入同一视野。",
+        "question": "想把沙滩和传统浴场一起看，怎么走？",
+        "answer": "沿哥伦步道走到比乌德斯平台，再沿海滨原路折返。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.805496,
+      "longitude": -0.798988
+    },
+    "address": "Paseo Colón",
+    "additionalImage": "/nearby/playa-de-colon-2.jpg"
   },
   {
     "slug": "cerca/playa-el-castillico",
@@ -89,19 +140,36 @@
       "es": {
         "title": "Playa El Castillico",
         "intro": "El Castillico combina una franja de arena dorada con paseo y acceso desde la trama urbana, en el Mar Menor.",
-        "walk": "Usa el paseo para reconocer las bajadas a la arena y elige una antes de cargar con las cosas de playa."
+        "walk": "Usa el paseo para reconocer las bajadas a la arena y elige una antes de cargar con las cosas de playa.",
+        "history": "El Castillico pertenece al frente urbano de Santiago de la Ribera, donde el paseo conecta calles residenciales y arenales.",
+        "observation": "Localiza la rampa o bajada que más te convenga desde el paseo antes de llevar el equipo a la arena.",
+        "question": "¿Puedo disfrutar de la costa sin bajar a la arena?",
+        "answer": "Sí, sigue el paseo y busca un tramo despejado para mirar hacia el Mar Menor."
       },
       "en": {
         "title": "El Castillico Beach",
         "intro": "El Castillico combines golden sand, a promenade and access from the adjoining streets on the Mar Menor.",
-        "walk": "Use the promenade to check the approaches to the sand before carrying your beach gear down."
+        "walk": "Use the promenade to check the approaches to the sand before carrying your beach gear down.",
+        "history": "El Castillico belongs to Santiago de la Ribera’s urban waterfront, where the promenade links residential streets with the sand.",
+        "observation": "Pick a suitable ramp or approach from the promenade before carrying beach gear down.",
+        "question": "Can I see the coast without going onto the sand?",
+        "answer": "Yes. Stay on the promenade and find an open view across the Mar Menor."
       },
       "zh": {
         "title": "卡斯蒂利科海滩",
         "intro": "卡斯蒂利科面向小海潟湖，金色沙滩旁就是步道，可从城区街道进入。",
-        "walk": "先在步道上找好通往沙滩的入口，再带上装备下去。"
+        "walk": "先在步道上找好通往沙滩的入口，再带上装备下去。",
+        "history": "这片海滩连接圣地亚哥德拉里韦拉的住宅街区与潟湖岸线。",
+        "observation": "带装备下沙前，先在步道上找到坡道或适合同行者的入口。",
+        "question": "不下沙滩也能看到海岸吗？",
+        "answer": "可以，沿步道找一处视野开阔的位置远眺小海。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.813515,
+      "longitude": -0.791704
+    },
+    "additionalImage": "/nearby/playa-el-castillico-2.jpg"
   },
   {
     "slug": "cerca/playa-barnuevo",
@@ -115,19 +183,37 @@
       "es": {
         "title": "Playa Barnuevo",
         "intro": "Barnuevo está junto a la explanada del mismo nombre, en el casco urbano; es una buena parada para combinar paseo y playa.",
-        "walk": "Empieza por la explanada y busca el acceso más cómodo entre las escaleras y la bajada adaptada descrita en la ficha."
+        "walk": "Empieza por la explanada y busca el acceso más cómodo entre las escaleras y la bajada adaptada descrita en la ficha.",
+        "history": "La explanada Barnuevo reúne el paseo, el arenal y varios recuerdos de la historia de Santiago de la Ribera.",
+        "observation": "Usa la plaza como referencia y busca después las figuras del Cadete y del Peregrino.",
+        "question": "¿Dónde quedamos antes de bajar al agua?",
+        "answer": "La explanada es el punto más fácil de identificar; desde ella localiza las bajadas al arenal."
       },
       "en": {
         "title": "Barnuevo Beach",
         "intro": "Barnuevo sits beside its namesake square in town, making it an easy stop for both promenade and beach time.",
-        "walk": "Start at the square and look for the most convenient approach, using the steps or the accessible entry shown in the visitor listing."
+        "walk": "Start at the square and look for the most convenient approach, using the steps or the accessible entry shown in the visitor listing.",
+        "history": "Barnuevo square brings together the promenade, the beach and reminders of Santiago de la Ribera’s history.",
+        "observation": "Use the square as your landmark, then look for the Cadet and Pilgrim figures.",
+        "question": "Where can we meet before heading onto the beach?",
+        "answer": "Meet in the square and look for the beach approaches from there."
       },
       "zh": {
         "title": "巴尔努埃沃海滩",
         "intro": "巴尔努埃沃海滩紧邻城区同名广场，适合在海滨散步途中停下来。",
-        "walk": "从广场出发，可选台阶或旅游局资料所示的无障碍入口。"
+        "walk": "从广场出发，可选台阶或旅游局资料所示的无障碍入口。",
+        "history": "巴尔努埃沃广场把海滨步道、沙滩与镇上的纪念雕塑串在一起。",
+        "observation": "先找到广场，再沿岸寻找军校学员和朝圣者两座雕像。",
+        "question": "同行者在哪里集合比较方便？",
+        "answer": "约在同名广场，再从广场找通往沙滩的入口。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.797948,
+      "longitude": -0.803376
+    },
+    "address": "Explanada Barnuevo",
+    "additionalImage": "/nearby/playa-barnuevo-2.jpg"
   },
   {
     "slug": "cerca/playa-el-pescador",
@@ -141,19 +227,37 @@
       "es": {
         "title": "Playa El Pescador",
         "intro": "El Pescador es una playa corta y urbana con perfil deportivo y una parada de autobús local cerca.",
-        "walk": "Recorre primero el borde del paseo para localizar las zonas de actividad y escoger dónde descansar sin cruzarlas."
+        "walk": "Recorre primero el borde del paseo para localizar las zonas de actividad y escoger dónde descansar sin cruzarlas.",
+        "history": "Este tramo urbano muestra cómo conviven el paseo y los usos deportivos del Mar Menor.",
+        "observation": "Mira la señalización desde el paseo para distinguir la zona de actividad antes de elegir dónde parar.",
+        "question": "¿Sirve para una parada corta sin coche?",
+        "answer": "Sí; combina la parada de autobús local con la caminata por el paseo."
       },
       "en": {
         "title": "El Pescador Beach",
         "intro": "El Pescador is a short urban beach with a sports focus and a local bus stop nearby.",
-        "walk": "Walk the promenade first to see where activities are taking place and pick a resting spot clear of them."
+        "walk": "Walk the promenade first to see where activities are taking place and pick a resting spot clear of them.",
+        "history": "This urban stretch shows how the promenade and Mar Menor sports activities share the waterfront.",
+        "observation": "Read the signs from the promenade to locate activity areas before picking a place to stop.",
+        "question": "Is this a good short stop without a car?",
+        "answer": "Yes. Combine the nearby local bus stop with a walk along the promenade."
       },
       "zh": {
         "title": "渔人海滩",
         "intro": "渔人海滩是短小的城市运动海滩，附近有本地公交站。",
-        "walk": "先沿步道辨认活动区，选一处无需穿越场地的休息点。"
+        "walk": "先沿步道辨认活动区，选一处无需穿越场地的休息点。",
+        "history": "这段城市岸线把小海的水上运动与日常散步放在同一处。",
+        "observation": "先从步道读活动区标识，再选择休息点。",
+        "question": "不开车也适合短暂停留吗？",
+        "answer": "可以，从附近本地公交站步行到海滨步道。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.802301,
+      "longitude": -0.801196
+    },
+    "address": "Paseo Colón",
+    "additionalImage": "/nearby/playa-el-pescador-2.jpg"
   },
   {
     "slug": "cerca/playa-la-hita",
@@ -166,19 +270,36 @@
       "es": {
         "title": "Playa La Hita",
         "intro": "Entre Santiago de la Ribera y Los Alcázares, antiguas salinas y pequeños humedales hacen de La Hita una parada de observación de aves.",
-        "walk": "Lleva prismáticos y observa desde el acceso señalizado; mira primero el borde de las charcas, donde la vegetación cambia al acercarse al agua."
+        "walk": "Lleva prismáticos y observa desde el acceso señalizado; mira primero el borde de las charcas, donde la vegetación cambia al acercarse al agua.",
+        "history": "Las antiguas salinas dejaron pequeñas masas de agua que hoy forman parte del humedal de La Hita. Este litoral está dentro de una Zona de Especial Protección para las Aves.",
+        "observation": "Desde el paso habilitado, observa primero la franja de vegetación entre charca y orilla.",
+        "question": "¿Qué llevo para ver aves sin acercarme?",
+        "answer": "Unos prismáticos permiten observarlas desde la pasarela y mantener distancia."
       },
       "en": {
         "title": "La Hita Beach",
         "intro": "Between Santiago de la Ribera and Los Alcázares, former salt pans and small wetlands make La Hita a birdwatching stop.",
-        "walk": "Bring binoculars and watch from the marked approach. Scan the pond edges first, where the vegetation changes near the water."
+        "walk": "Bring binoculars and watch from the marked approach. Scan the pond edges first, where the vegetation changes near the water.",
+        "history": "Former salt works left small bodies of water that now form part of the La Hita wetland. This shore is within a Special Protection Area for birds.",
+        "observation": "From the designated path, scan the vegetation between ponds and shore first.",
+        "question": "What should I bring to watch birds from a distance?",
+        "answer": "Bring binoculars so you can watch from the boardwalk without approaching them."
       },
       "zh": {
         "title": "拉伊塔海滩",
         "intro": "拉伊塔位于圣地亚哥德拉里韦拉与洛斯阿尔卡萨雷斯之间，旧盐田和小片湿地适合观鸟。",
-        "walk": "带望远镜，从有标识的入口观察。先看水塘边缘，临水处的植被层次最明显。"
+        "walk": "带望远镜，从有标识的入口观察。先看水塘边缘，临水处的植被层次最明显。",
+        "history": "旧盐田留下的小片浅水面如今构成拉伊塔湿地的一部分。这段岸线位于鸟类特别保护区。",
+        "observation": "从指定步道先看水塘与岸边之间的植被带。",
+        "question": "怎样观察鸟类又不靠近它们？",
+        "answer": "带双筒望远镜，在栈道上与鸟类保持距离。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.76102,
+      "longitude": -0.821886
+    },
+    "additionalImage": "/nearby/playa-la-hita-2.jpg"
   },
   {
     "slug": "cerca/iglesia-san-francisco-javier",
@@ -192,19 +313,36 @@
       "es": {
         "title": "Iglesia Parroquial de San Francisco Javier",
         "intro": "La parroquia domina la plaza de España con fachada neoclásica e interior barroco murciano.",
-        "walk": "Cruza la plaza para ver la fachada completa y, si hay acceso, entra después para comparar el interior. Deja la visita interior para fuera de las celebraciones."
+        "walk": "Cruza la plaza para ver la fachada completa y, si hay acceso, entra después para comparar el interior. Deja la visita interior para fuera de las celebraciones.",
+        "history": "La iglesia del siglo XVIII se levantó sobre una ermita del XVI, próxima a un cruce de caminos. Su fachada neoclásica da a la plaza de España.",
+        "observation": "Desde el lado opuesto de la plaza compara la fachada neoclásica con el barroco murciano del interior cuando haya acceso.",
+        "question": "¿Qué miro primero si la iglesia está cerrada?",
+        "answer": "Recorre la plaza y encuadra desde allí la fachada completa."
       },
       "en": {
         "title": "Church of San Francisco Javier",
         "intro": "The parish church overlooks Plaza de España with a Neoclassical façade and Murcian Baroque interior.",
-        "walk": "Cross the square for a complete view of the façade and go inside when access permits. Time the interior visit around services."
+        "walk": "Cross the square for a complete view of the façade and go inside when access permits. Time the interior visit around services.",
+        "history": "The eighteenth-century church was built on a sixteenth-century chapel near a crossroads. Its Neoclassical façade faces Plaza de España.",
+        "observation": "From across the square, study the Neoclassical front, then compare it with the Murcian Baroque interior when open.",
+        "question": "What can I see if the church is closed?",
+        "answer": "Walk across the square for an unobstructed view of the façade."
       },
       "zh": {
         "title": "圣方济各·沙勿略教堂",
         "intro": "教堂面朝西班牙广场，外立面为新古典主义风格，内部是穆尔西亚巴洛克风格。",
-        "walk": "穿过广场可看完整立面。室内开放时再进去比较两种风格，避开礼拜时段。"
+        "walk": "穿过广场可看完整立面。室内开放时再进去比较两种风格，避开礼拜时段。",
+        "history": "十八世纪的教堂建于十六世纪旧礼拜堂之上，旧堂邻近当时的交通岔口。如今，新古典主义正立面面向西班牙广场。",
+        "observation": "从广场对面看新古典主义立面，开放时再入内对照穆尔西亚巴洛克风格。",
+        "question": "教堂关闭时值得停留吗？",
+        "answer": "值得，横穿广场便能看到完整的外立面。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.805635,
+      "longitude": -0.835122
+    },
+    "additionalImage": "/nearby/iglesia-san-francisco-javier-2.jpg"
   },
   {
     "slug": "cerca/museo-historia-local-san-javier",
@@ -218,19 +356,36 @@
       "es": {
         "title": "Museo de Historia Local de San Javier",
         "intro": "El antiguo cuartel de la Guardia Civil conserva el patio y las garitas, y alberga salas sobre la vida tradicional de San Javier.",
-        "walk": "Observa primero la planta en L del edificio y empieza después por la colección etnológica para relacionar los objetos con los oficios del municipio."
+        "walk": "Observa primero la planta en L del edificio y empieza después por la colección etnológica para relacionar los objetos con los oficios del municipio.",
+        "history": "El antiguo cuartel de mediados del siglo XX conserva el cuerpo en L, el patio y las garitas. El museo local nació en 1996 y cuenta la historia del municipio a través de la agricultura, la pesca y la aviación.",
+        "observation": "Fíjate en las garitas y en el patio antes de pasar a los objetos y oficios expuestos.",
+        "question": "¿Por dónde empiezo si dispongo de poco tiempo?",
+        "answer": "Empieza por el patio y elige después una sala centrada en vida cotidiana u oficios."
       },
       "en": {
         "title": "San Javier Local History Museum",
         "intro": "The former Civil Guard barracks retains its courtyard and sentry boxes and houses exhibits on traditional life in San Javier.",
-        "walk": "Notice the L-shaped plan before starting in the ethnology collection, where objects give context to local trades."
+        "walk": "Notice the L-shaped plan before starting in the ethnology collection, where objects give context to local trades.",
+        "history": "The mid-twentieth-century barracks retains its L-shaped main block, courtyard and sentry boxes. Founded in 1996, the museum follows local history through farming, fishing and aviation.",
+        "observation": "Look at the sentry boxes and courtyard before examining the tools and trades on display.",
+        "question": "Where should I start on a short visit?",
+        "answer": "Start with the courtyard, then pick one room on everyday life or local trades."
       },
       "zh": {
         "title": "圣哈维尔地方历史博物馆",
         "intro": "旧国民警卫队营房保留庭院和岗亭，展厅介绍圣哈维尔的传统生活。",
-        "walk": "先辨认建筑的 L 形布局，再从民俗展入手，把展品和当地传统行当联系起来。"
+        "walk": "先辨认建筑的 L 形布局，再从民俗展入手，把展品和当地传统行当联系起来。",
+        "history": "二十世纪中叶的旧营房保留了 L 形主楼、院落和岗亭。1996 年开办的地方博物馆以农业、渔业和航空串起市镇历史。",
+        "observation": "看完岗亭与院落，再进展厅观察当地生活和行业用具。",
+        "question": "时间不多怎么逛？",
+        "answer": "先看院落，再选一间介绍日常生活或传统行业的展厅。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.806688,
+      "longitude": -0.836237
+    },
+    "additionalImage": "/nearby/museo-historia-local-san-javier-2.jpg"
   },
   {
     "slug": "cerca/iglesia-santiago-apostol",
@@ -244,19 +399,36 @@
       "es": {
         "title": "Iglesia de Santiago Apóstol",
         "intro": "La parroquia de avenida Sandoval tiene una fachada moderna con cruces dedicadas al apóstol y raíces en la primera capilla de la localidad.",
-        "walk": "Mira las cruces de la fachada desde la avenida y enlaza después a pie con la ribera; comprueba el acceso antes de entrar."
+        "walk": "Mira las cruces de la fachada desde la avenida y enlaza después a pie con la ribera; comprueba el acceso antes de entrar.",
+        "history": "La parroquia recuerda la primera capilla de Santiago de la Ribera y el desarrollo del núcleo costero.",
+        "observation": "En la avenida, busca la cruz de Santiago y observa cómo se integra en la fachada moderna.",
+        "question": "¿Cómo enlazo la iglesia con la ribera?",
+        "answer": "Recorre la avenida Sandoval hacia el paseo y continúa hasta la explanada Barnuevo."
       },
       "en": {
         "title": "Church of Santiago Apóstol",
         "intro": "The parish church on Avenida Sandoval has a modern façade decorated with the apostle’s crosses and roots in the town’s first chapel.",
-        "walk": "Look for the crosses from the avenue and continue on foot to the waterfront. Check access before going inside."
+        "walk": "Look for the crosses from the avenue and continue on foot to the waterfront. Check access before going inside.",
+        "history": "The parish recalls Santiago de la Ribera’s first chapel and the growth of the coastal settlement.",
+        "observation": "From the avenue, find the Cross of Saint James set into the modern façade.",
+        "question": "How can I link the church with the waterfront?",
+        "answer": "Follow Avenida Sandoval toward the promenade and on to Barnuevo square."
       },
       "zh": {
         "title": "圣雅各教堂",
         "intro": "大道上的这座教堂外立面采用现代设计，饰有圣雅各十字，历史可追溯至镇上早期的小礼拜堂。",
-        "walk": "先在大道上看立面十字，再步行去海滨。入内前查看开放情况。"
+        "walk": "先在大道上看立面十字，再步行去海滨。入内前查看开放情况。",
+        "history": "教堂承接镇上早期礼拜堂的历史，见证滨水聚落的发展。",
+        "observation": "从大道一侧寻找圣雅各十字，留意它与现代立面的结合。",
+        "question": "教堂怎样和海滨一起走？",
+        "answer": "沿桑多瓦尔大道向水边走，接上海滨步道后可步行至巴尔努埃沃广场。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.797202,
+      "longitude": -0.804808
+    },
+    "additionalImage": "/nearby/iglesia-santiago-apostol-2.jpg"
   },
   {
     "slug": "cerca/capilla-del-carmen",
@@ -270,19 +442,36 @@
       "es": {
         "title": "Capilla del Carmen",
         "intro": "La pequeña capilla de plaza del Segura está ligada a la tradición marinera de la Virgen del Carmen y su procesión por el Mar Menor.",
-        "walk": "Observa la capilla desde la plaza y luego camina hacia el agua para entender cómo se relaciona la fiesta con la vida del paseo."
+        "walk": "Observa la capilla desde la plaza y luego camina hacia el agua para entender cómo se relaciona la fiesta con la vida del paseo.",
+        "history": "La capilla está vinculada a la devoción marinera a la Virgen del Carmen y a su procesión por el agua.",
+        "observation": "Desde la plaza del Segura, mira la escala de la capilla antes de continuar hacia el paseo.",
+        "question": "¿Hay que entrar para entender la visita?",
+        "answer": "La plaza y la ribera bastan para entender la relación entre la capilla y la tradición marinera; para entrar, respeta el culto."
       },
       "en": {
         "title": "Capilla del Carmen",
         "intro": "The chapel on Plaza del Segura is tied to the seafaring tradition of Our Lady of Mount Carmel and her procession on the Mar Menor.",
-        "walk": "View the chapel from the square and then walk to the shore to see how the celebration connects with the waterfront."
+        "walk": "View the chapel from the square and then walk to the shore to see how the celebration connects with the waterfront.",
+        "history": "The chapel is tied to seafarers’ devotion to Our Lady of Mount Carmel and the procession on the water.",
+        "observation": "From Plaza del Segura, take in the chapel’s small scale before continuing toward the waterfront.",
+        "question": "Do I need to go inside to appreciate the stop?",
+        "answer": "The square and shore explain the link with maritime tradition. If you enter, respect services."
       },
       "zh": {
         "title": "卡门小礼拜堂",
         "intro": "塞古拉广场的小礼拜堂与渔民敬奉卡门圣母的传统有关，庆典时有水上游行。",
-        "walk": "从广场观察礼拜堂，再走到水边，体会庆典与滨水生活的联系。"
+        "walk": "从广场观察礼拜堂，再走到水边，体会庆典与滨水生活的联系。",
+        "history": "小礼拜堂与渔民敬奉卡门圣母的传统及水上游行有关。",
+        "observation": "从塞古拉广场看小堂的尺度，再向海滨走，能理解这段地方传统。",
+        "question": "一定要进入小堂吗？",
+        "answer": "广场与海滨已能说明小堂和渔民传统的关系；入内时请尊重礼拜。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.79859,
+      "longitude": -0.81359
+    },
+    "additionalImage": "/nearby/capilla-del-carmen-2.jpg"
   },
   {
     "slug": "cerca/ermita-y-pinada-san-blas",
@@ -295,19 +484,37 @@
       "es": {
         "title": "Ermita de San Blas y Pinada",
         "intro": "Entre San Javier y Santiago de la Ribera, la ermita y la pinada cuentan la historia del barrio de San Blas; la capilla anterior formaba parte de una casa solariega.",
-        "walk": "Empieza por la pinada y acércate a la ermita desde los caminos públicos; fíjate en el cambio entre arbolado y arquitectura del barrio."
+        "walk": "Empieza por la pinada y acércate a la ermita desde los caminos públicos; fíjate en el cambio entre arbolado y arquitectura del barrio.",
+        "history": "El paraje conecta la historia de las casas de campo con la devoción local a San Blas.",
+        "observation": "Observa la capilla y la pinada juntas: la sombra y el cambio de escala respecto a la ribera son parte de la visita.",
+        "question": "¿Es mejor llegar desde la playa o tratarla como otra parada?",
+        "answer": "Plantéala como una parada interior entre San Javier y la ribera y orienta el paseo hacia la pinada."
       },
       "en": {
         "title": "San Blas Chapel and Pine Grove",
         "intro": "Between San Javier and Santiago de la Ribera, the chapel and pines tell the story of the San Blas district. The earlier chapel stood within a country house.",
-        "walk": "Start in the pine grove and approach the chapel along public paths, noticing how the neighbourhood shifts from trees to buildings."
+        "walk": "Start in the pine grove and approach the chapel along public paths, noticing how the neighbourhood shifts from trees to buildings.",
+        "history": "The site connects the history of country estates with local devotion to Saint Blaise.",
+        "observation": "Look at the chapel and pines together; their shade and scale distinguish this stop from the open waterfront.",
+        "question": "Should I walk here from the beach or plan a separate stop?",
+        "answer": "Treat it as an inland stop between San Javier and the shore and orient your walk toward the pine grove."
       },
       "zh": {
         "title": "圣布拉斯礼拜堂与松林",
         "intro": "礼拜堂和松林位于圣哈维尔与海滨之间。早期礼拜堂曾是乡间宅邸的一部分。",
-        "walk": "从松林开始，走公共步道接近礼拜堂，留意林地到街区建筑的过渡。"
+        "walk": "从松林开始，走公共步道接近礼拜堂，留意林地到街区建筑的过渡。",
+        "history": "这里把乡间宅邸的历史与当地对圣布拉斯的敬奉联系在一起。",
+        "observation": "把松林和礼拜堂一起观察，树荫与建筑的尺度和开阔海滨很不一样。",
+        "question": "能否把它当作海滩的顺路一站？",
+        "answer": "将它安排为圣哈维尔镇与海滨之间的一处内陆停留，抵达后先找松林。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.805118,
+      "longitude": -0.811064
+    },
+    "address": "Plaza de San Blas",
+    "additionalImage": "/nearby/ermita-y-pinada-san-blas-2.jpg"
   },
   {
     "slug": "cerca/monumento-al-cadete",
@@ -321,19 +528,36 @@
       "es": {
         "title": "Monumento al Cadete",
         "intro": "El cadete de bronce de Manuel Páez recuerda la presencia de los alumnos de aviación en el paisaje de Santiago de la Ribera.",
-        "walk": "Desde la explanada Barnuevo busca el cadete en el paseo Colón y fotografía su silueta con la ribera al fondo."
+        "walk": "Desde la explanada Barnuevo busca el cadete en el paseo Colón y fotografía su silueta con la ribera al fondo.",
+        "history": "El bronce de Manuel Páez recuerda la relación de Santiago de la Ribera con los alumnos de la Academia General del Aire.",
+        "observation": "Desde un lateral del paseo, encuadra la figura de cuerpo entero y deja espacio hacia la laguna.",
+        "question": "¿Cómo la distingo del Peregrino?",
+        "answer": "Busca el uniforme del cadete en el paseo; el Peregrino lleva atributos jacobeos en la explanada."
       },
       "en": {
         "title": "Cadet Monument",
         "intro": "Manuel Páez’s bronze cadet recalls the aviation students who became a familiar sight in Santiago de la Ribera.",
-        "walk": "From Barnuevo square, find the cadet on Paseo Colón and frame the figure with the waterfront behind it."
+        "walk": "From Barnuevo square, find the cadet on Paseo Colón and frame the figure with the waterfront behind it.",
+        "history": "Manuel Páez’s bronze recalls Santiago de la Ribera’s ties to air academy cadets.",
+        "observation": "Step to the side of the promenade to frame the full figure against the lagoon.",
+        "question": "How do I tell it apart from the Pilgrim monument?",
+        "answer": "Look for the cadet’s uniform on the promenade. The Pilgrim has Camino attributes in the square."
       },
       "zh": {
         "title": "军校学员雕像",
         "intro": "曼努埃尔·帕埃斯创作的青铜学员像，记录了航空学员在这座海滨小镇的身影。",
-        "walk": "从巴尔努埃沃广场走上哥伦步道找雕像，可用海滨作背景拍摄。"
+        "walk": "从巴尔努埃沃广场走上哥伦步道找雕像，可用海滨作背景拍摄。",
+        "history": "曼努埃尔·帕埃斯的青铜像记录了海滨小镇与空军学院学员之间的联系。",
+        "observation": "站在步道侧面拍雕像全身，让身后留出潟湖空间。",
+        "question": "学员像与朝圣者像怎样区分？",
+        "answer": "在步道找穿制服的学员像；广场上带有朝圣标志的是另一座。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.79632,
+      "longitude": -0.804897
+    },
+    "additionalImage": "/nearby/monumento-al-cadete-2.jpg"
   },
   {
     "slug": "cerca/monumento-patrulla-aguila",
@@ -347,17 +571,29 @@
       "es": {
         "title": "Monumento Piloto Patrulla Águila",
         "intro": "El piloto en bronce de tamaño natural conmemora cuatro décadas de la Patrulla Águila al inicio de la avenida Aviación Española.",
-        "walk": "Acércate desde el parque Almansa y cambia de ángulo para ver los detalles del uniforme y el contexto de la avenida."
+        "walk": "Acércate desde el parque Almansa y cambia de ángulo para ver los detalles del uniforme y el contexto de la avenida.",
+        "history": "La figura a tamaño natural celebra cuarenta años de la Patrulla Águila y enlaza con la identidad aeronáutica de San Javier.",
+        "observation": "Busca el uniforme de piloto y toma distancia para incluir la avenida en el encuadre.",
+        "question": "¿Es la misma estatua que el Cadete?",
+        "answer": "Son dos paradas: el piloto está en San Javier y el Cadete en el paseo de Santiago de la Ribera."
       },
       "en": {
         "title": "Patrulla Águila Pilot Monument",
         "intro": "A life-sized bronze pilot at the start of Avenida Aviación Española commemorates four decades of the Patrulla Águila flying team.",
-        "walk": "Approach from Parque Almansa and change angles to see the uniform details and the avenue around the statue."
+        "walk": "Approach from Parque Almansa and change angles to see the uniform details and the avenue around the statue.",
+        "history": "The life-size pilot commemorates forty years of the Patrulla Águila and San Javier’s aviation identity.",
+        "observation": "Look closely at the uniform, then step back to include the avenue.",
+        "question": "Is this the same statue as the Cadet?",
+        "answer": "They are separate stops: the pilot is in San Javier and the Cadet is on the Santiago de la Ribera promenade."
       },
       "zh": {
         "title": "雄鹰飞行表演队纪念像",
         "intro": "西班牙航空大道入口的等身青铜飞行员像，纪念雄鹰飞行表演队四十周年。",
-        "walk": "从阿尔曼萨公园接近，换个角度看制服细节和雕像与大道的关系。"
+        "walk": "从阿尔曼萨公园接近，换个角度看制服细节和雕像与大道的关系。",
+        "history": "等身飞行员纪念雄鹰飞行表演队四十周年，也反映圣哈维尔的航空传统。",
+        "observation": "先近看制服细节，再退开把大道一起纳入画面。",
+        "question": "这就是海滨的学员像吗？",
+        "answer": "两座雕像分处两地：飞行员在圣哈维尔镇，学员像在圣地亚哥德拉里韦拉步道。"
       }
     }
   },
@@ -372,19 +608,37 @@
       "es": {
         "title": "Playa de La Concha",
         "intro": "El club náutico, el puerto y un balneario tradicional dan a La Concha una vista distinta de la ribera urbana.",
-        "walk": "Empieza por el paseo, busca el balneario desde tierra y recorre la arena sin entrar en las zonas de maniobra del puerto."
+        "walk": "Empieza por el paseo, busca el balneario desde tierra y recorre la arena sin entrar en las zonas de maniobra del puerto.",
+        "history": "El balneario y las instalaciones náuticas conservan en este tramo la relación histórica de Los Alcázares con el baño y la navegación.",
+        "observation": "Desde tierra, compara la silueta del balneario con las embarcaciones y las líneas del puerto.",
+        "question": "¿Qué punto sirve de referencia para volver al paseo?",
+        "answer": "Usa el frente del club náutico y el balneario para orientarte desde el espacio público."
       },
       "en": {
         "title": "La Concha Beach",
         "intro": "The yacht club, harbour and traditional bathing pavilion give La Concha a distinctive urban waterfront.",
-        "walk": "Start on the promenade, spot the bathing pavilion from land and keep clear of harbour operating areas when walking the beach."
+        "walk": "Start on the promenade, spot the bathing pavilion from land and keep clear of harbour operating areas when walking the beach.",
+        "history": "The bathing pavilion and nautical facilities preserve the town’s historic ties to swimming and boating.",
+        "observation": "From land, compare the bathing structure’s silhouette with the boats and lines of the harbour.",
+        "question": "Which landmark helps me return to the promenade?",
+        "answer": "Use the yacht-club frontage and bathing pavilion to orient yourself from publicly accessible areas."
       },
       "zh": {
         "title": "拉孔查海滩",
         "intro": "游艇俱乐部、港口和传统浴场亭构成拉孔查独特的城市岸线。",
-        "walk": "先走步道，在岸上找传统浴场亭，走沙滩时避开港口作业区域。"
+        "walk": "先走步道，在岸上找传统浴场亭，走沙滩时避开港口作业区域。",
+        "history": "浴场亭与航海设施保留了洛斯阿尔卡萨雷斯的沐浴和航海传统。",
+        "observation": "从岸上对照浴场轮廓、船只和港池线条。",
+        "question": "回到海滨步道时靠什么辨路？",
+        "answer": "在公共区域以游艇俱乐部一侧和浴场亭作为方向参照。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.736799,
+      "longitude": -0.850851
+    },
+    "address": "Club Náutico de Los Alcázares",
+    "additionalImage": "/nearby/playa-de-la-concha-2.jpg"
   },
   {
     "slug": "cerca/playa-carrion",
@@ -397,19 +651,37 @@
       "es": {
         "title": "Playa Carrión",
         "intro": "El paseo Carrión acompaña a esta playa del centro de Los Alcázares y permite acercarse al agua entre tramos del recorrido urbano.",
-        "walk": "Entra desde el paseo y alarga la caminata hasta el cruce con calle Cartagena para localizar el homenaje a Saza."
+        "walk": "Entra desde el paseo y alarga la caminata hasta el cruce con calle Telégrafos para localizar el homenaje a Saza.",
+        "history": "El paseo Carrión forma parte de la antigua fachada lacustre de Los Alcázares.",
+        "observation": "Mira hacia el cruce con Cartagena para encontrar la escultura dedicada a Saza y encuadrarla con el agua al fondo.",
+        "question": "¿Qué parada cultural puedo añadir sin salir del paseo?",
+        "answer": "Busca el monumento a José Sazatornil en el cruce del paseo con calle Telégrafos."
       },
       "en": {
         "title": "Carrión Beach",
         "intro": "Paseo Carrión runs along this central Los Alcázares beach, making it easy to step down to the water during a town walk.",
-        "walk": "Enter from the promenade and continue to Calle Cartagena to find the tribute to Saza."
+        "walk": "Enter from the promenade and continue to Calle Telégrafos to find the tribute to Saza.",
+        "history": "Paseo Carrión forms part of the old lakefront of Los Alcázares.",
+        "observation": "Look toward the Calle Telégrafos junction for the statue of Saza and frame it against the water.",
+        "question": "What cultural stop can I add without leaving the promenade?",
+        "answer": "Look for the José Sazatornil monument at the junction with Calle Telégrafos."
       },
       "zh": {
         "title": "卡里翁海滩",
         "intro": "卡里翁步道沿着洛斯阿尔卡萨雷斯市中心的海滩延伸，逛街途中就能走到水边。",
-        "walk": "从步道进入，再走到卡塔赫纳街交叉口，可顺路看演员萨萨的纪念像。"
+        "walk": "从步道进入，再走到电报街（Calle Telégrafos）交叉口，可顺路看演员萨萨的纪念像。",
+        "history": "卡里翁海滨步道是洛斯阿尔卡萨雷斯老镇的沿湖门户之一。",
+        "observation": "找到与电报街（Calle Telégrafos）相交的位置，可把萨萨雕像与水面一起拍入画面。",
+        "question": "不离开步道能加哪处文化景点？",
+        "answer": "在步道与电报街（Calle Telégrafos）交汇处看何塞·萨萨托尼尔纪念像。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.736803,
+      "longitude": -0.850132
+    },
+    "address": "Paseo Carrión",
+    "additionalImage": "/nearby/playa-carrion-2.jpg"
   },
   {
     "slug": "cerca/playa-manzanares",
@@ -422,19 +694,37 @@
       "es": {
         "title": "Playa Manzanares",
         "intro": "Manzanares abre una vista tranquila al Mar Menor y al frente histórico de Los Alcázares.",
-        "walk": "Camina junto a la orilla y vuelve por el paseo para comparar las vistas del agua y de las fachadas históricas."
+        "walk": "Camina junto a la orilla y vuelve por el paseo para comparar las vistas del agua y de las fachadas históricas.",
+        "history": "Manzanares queda frente al casco histórico, donde la arquitectura de veraneo todavía marca la imagen de la ribera.",
+        "observation": "Alterna una vista rasante desde la orilla con otra en dirección a los edificios antiguos del paseo.",
+        "question": "¿Qué edificio merece la pena añadir al recorrido?",
+        "answer": "Busca La Encarnación en el frente histórico y consulta el acceso en su recepción."
       },
       "en": {
         "title": "Manzanares Beach",
         "intro": "Manzanares opens onto a quiet view of the Mar Menor and the historic Los Alcázares waterfront.",
-        "walk": "Walk by the water and return on the promenade for different views of the lagoon and historic façades."
+        "walk": "Walk by the water and return on the promenade for different views of the lagoon and historic façades.",
+        "history": "Manzanares faces the old town, where holiday architecture still shapes the waterfront.",
+        "observation": "Try a low view from the shore, then turn your camera toward the older buildings along the promenade.",
+        "question": "Which building makes a worthwhile extra stop?",
+        "answer": "Find La Encarnación along the historic waterfront and ask reception about access."
       },
       "zh": {
         "title": "曼萨纳雷斯海滩",
         "intro": "曼萨纳雷斯海滩面向平静的小海潟湖与洛斯阿尔卡萨雷斯老海滨。",
-        "walk": "去程沿水边走，回程上步道，分别看看潟湖与老建筑立面。"
+        "walk": "去程沿水边走，回程上步道，分别看看潟湖与老建筑立面。",
+        "history": "曼萨纳雷斯面向老城区，沿岸度假建筑仍影响今天的海滨景观。",
+        "observation": "先从水边低角度拍潟湖，再转向步道旁的老建筑。",
+        "question": "哪座建筑适合顺路看？",
+        "answer": "沿旧海滨找恩卡纳西翁历史浴场，到访时向前台询问开放范围。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.741592,
+      "longitude": -0.848968
+    },
+    "address": "Paseo de la Concha",
+    "additionalImage": "/nearby/playa-manzanares-2.jpg"
   },
   {
     "slug": "cerca/playa-del-espejo",
@@ -447,19 +737,37 @@
       "es": {
         "title": "Playa del Espejo",
         "intro": "La plaza del Espejo conecta esta playa con el centro turístico de Los Alcázares y es su referencia más fácil de reconocer.",
-        "walk": "Queda en la plaza si vas en grupo y baja desde allí al paseo; al regresar, usa la plaza como punto de reunión."
+        "walk": "Queda en la plaza si vas en grupo y baja desde allí al paseo; al regresar, usa la plaza como punto de reunión.",
+        "history": "La plaza del Espejo enlaza el núcleo urbano con el paseo del Mar Menor.",
+        "observation": "Fíjate en cómo cambia la perspectiva desde la plaza abierta hasta la orilla y usa esa línea para encuadrar.",
+        "question": "¿Dónde pongo el punto de encuentro si voy en grupo?",
+        "answer": "Utiliza la plaza del Espejo y continúa desde allí al acceso del arenal."
       },
       "en": {
         "title": "El Espejo Beach",
         "intro": "Plaza del Espejo connects the beach with central Los Alcázares and makes an easy landmark for finding it.",
-        "walk": "Meet at the square if you are with a group, then step onto the promenade. Use the same landmark for regrouping later."
+        "walk": "Meet at the square if you are with a group, then step onto the promenade. Use the same landmark for regrouping later.",
+        "history": "Plaza del Espejo links the town with the Mar Menor promenade.",
+        "observation": "Notice the change in perspective from the open square to the shore and use that view as a framing line.",
+        "question": "Where should a group meet?",
+        "answer": "Use Plaza del Espejo as the meeting point and continue to the beach from there."
       },
       "zh": {
         "title": "埃斯佩霍海滩",
         "intro": "埃斯佩霍广场连接海滩和镇上的旅游中心，也是最容易辨认的入口地标。",
-        "walk": "结伴出游可约在广场集合，再下到海滨步道。回程也方便在原地会合。"
+        "walk": "结伴出游可约在广场集合，再下到海滨步道。回程也方便在原地会合。",
+        "history": "埃斯佩霍广场把城区与小海海滨步道连起来。",
+        "observation": "从开阔的广场走到水边，留意视线变化，可用这条轴线构图。",
+        "question": "团体出游在哪里会合？",
+        "answer": "把埃斯佩霍广场设为集合点，再从广场步行到沙滩。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.74527,
+      "longitude": -0.84658
+    },
+    "address": "Plaza del Espejo",
+    "additionalImage": "/nearby/playa-del-espejo-2.jpg"
   },
   {
     "slug": "cerca/playa-de-las-palmeras",
@@ -472,19 +780,37 @@
       "es": {
         "title": "Playa de Las Palmeras",
         "intro": "Las palmeras del paseo marcan este tramo entre Los Alcázares y Los Narejos, con acceso desde el frente urbano.",
-        "walk": "Entra entre las avenidas Carril de las Palmeras y Mariano Ballester y recorre el paseo para encuadrar las palmeras con el agua de fondo."
+        "walk": "Entra entre las avenidas Carril de las Palmeras y Mariano Ballester y recorre el paseo para encuadrar las palmeras con el agua de fondo.",
+        "history": "Las Palmeras pertenece al paseo que reúne los tramos urbanos de Los Alcázares y Los Narejos.",
+        "observation": "Usa la hilera de palmeras como línea de fuga y decide en el paseo dónde bajar a la arena.",
+        "question": "¿Cuál es una referencia para localizar el acceso?",
+        "answer": "Busca el tramo entre avenida Carril de las Palmeras y avenida Mariano Ballester."
       },
       "en": {
         "title": "Las Palmeras Beach",
         "intro": "Palms line this section of promenade between Los Alcázares and Los Narejos, with access from the adjoining town streets.",
-        "walk": "Enter between Avenida Carril de las Palmeras and Avenida Mariano Ballester and walk the promenade for palms against the lagoon."
+        "walk": "Enter between Avenida Carril de las Palmeras and Avenida Mariano Ballester and walk the promenade for palms against the lagoon.",
+        "history": "Las Palmeras is part of the promenade linking the urban stretches of Los Alcázares and Los Narejos.",
+        "observation": "Use the palms as a leading line and pick your beach access from the promenade.",
+        "question": "Is there a landmark for finding the approach?",
+        "answer": "Look for the section between Avenida Carril de las Palmeras and Avenida Mariano Ballester."
       },
       "zh": {
         "title": "棕榈海滩",
         "intro": "两镇之间的步道棕榈成列，可从沿岸城区街道进入沙滩。",
-        "walk": "从两条大道之间上步道，沿路找棕榈树与潟湖同框的机位。"
+        "walk": "从两条大道之间上步道，沿路找棕榈树与潟湖同框的机位。",
+        "history": "棕榈海滩位于连接洛斯阿尔卡萨雷斯与洛斯纳雷霍斯的海滨步道上。",
+        "observation": "用成行棕榈作引导线，再从步道选择下沙入口。",
+        "question": "找沙滩入口有什么参照？",
+        "answer": "找棕榈小径大道与马里亚诺·巴列斯特大道之间的步道段。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.74984,
+      "longitude": -0.84405
+    },
+    "address": "Entre avenida Carril de las Palmeras y avenida Mariano Ballester",
+    "additionalImage": "/nearby/playa-de-las-palmeras-2.jpg"
   },
   {
     "slug": "cerca/playa-de-los-narejos",
@@ -498,19 +824,37 @@
       "es": {
         "title": "Playa de Los Narejos",
         "intro": "La playa de Punta Calera combina arena dorada, paseo amplio y terrazas en el núcleo de Los Narejos.",
-        "walk": "Fija Punta Calera como referencia y recorre el paseo antes de elegir entre arena, terraza o continuar a pie por la ribera."
+        "walk": "Fija Punta Calera como referencia y recorre el paseo antes de elegir entre arena, terraza o continuar a pie por la ribera.",
+        "history": "Punta Calera es un punto de referencia del desarrollo costero de Los Narejos, con paseo, terrazas y arenal.",
+        "observation": "Toma la vista desde el paseo para distinguir los espacios de estancia y las zonas señalizadas de actividad náutica.",
+        "question": "¿Qué visita histórica puedo combinar cerca de Los Narejos?",
+        "answer": "Añade las Balsas Romanas de Los Diegos y navega al cruce indicado en su ficha."
       },
       "en": {
         "title": "Los Narejos Beach",
         "intro": "The Punta Calera beach has golden sand, a wide promenade and terraces along the Los Narejos waterfront.",
-        "walk": "Use Punta Calera as your landmark and walk the promenade before choosing the sand, a terrace or a longer waterfront walk."
+        "walk": "Use Punta Calera as your landmark and walk the promenade before choosing the sand, a terrace or a longer waterfront walk.",
+        "history": "Punta Calera is a landmark in the coastal development of Los Narejos, with a promenade, terraces and beach.",
+        "observation": "Look from the promenade to distinguish places to stop from marked watersports zones.",
+        "question": "What historic stop can I add near Los Narejos?",
+        "answer": "Add Los Diegos Roman Basins and use the junction listed in its guide."
       },
       "zh": {
         "title": "洛斯纳雷霍斯海滩",
         "intro": "蓬塔卡莱拉一带的这片沙滩有金色沙地、宽阔步道和沿海露台。",
-        "walk": "以蓬塔卡莱拉为定位点，先走一段步道，再决定去沙滩、露台还是继续沿湖散步。"
+        "walk": "以蓬塔卡莱拉为定位点，先走一段步道，再决定去沙滩、露台还是继续沿湖散步。",
+        "history": "蓬塔卡莱拉是洛斯纳雷霍斯滨水发展的地标，步道、露台与沙滩在这里相接。",
+        "observation": "先从步道观察休息区和标示的水上运动区域。",
+        "question": "附近可以搭配什么历史景点？",
+        "answer": "加一站洛斯迭戈斯罗马遗址，按该景点独立地图导航。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.754322,
+      "longitude": -0.834837
+    },
+    "address": "Punta Calera",
+    "additionalImage": "/nearby/playa-de-los-narejos-2.jpg"
   },
   {
     "slug": "cerca/playa-las-salinas-los-alcazares",
@@ -524,19 +868,37 @@
       "es": {
         "title": "Playa de Las Salinas",
         "intro": "Esta playa del Mar Menor linda con el entorno de La Hita y tiene arena más gruesa que muchos tramos urbanos de la ribera.",
-        "walk": "Selecciona Los Alcázares en el mapa y mira hacia La Hita desde la orilla; la playa homónima de San Pedro queda en el Mediterráneo."
+        "walk": "Selecciona Los Alcázares en el mapa y mira hacia La Hita desde la orilla; la playa homónima de San Pedro queda en el Mediterráneo.",
+        "history": "Esta playa marca la transición entre Punta Calera y el entorno húmedo de La Hita.",
+        "observation": "Compara su arena más gruesa con los tramos urbanos y mira hacia los humedales sin salir del acceso.",
+        "question": "¿Cómo evito ir a la playa homónima del parque regional?",
+        "answer": "En el mapa elige la ficha de Los Alcázares, en la margen del Mar Menor."
       },
       "en": {
         "title": "Las Salinas Beach, Los Alcázares",
         "intro": "This Mar Menor beach borders the La Hita area and has coarser sand than many urban stretches along the lagoon.",
-        "walk": "Select Los Alcázares on the map and look toward La Hita from the shore. The San Pedro beach with the same name faces the Mediterranean."
+        "walk": "Select Los Alcázares on the map and look toward La Hita from the shore. The San Pedro beach with the same name faces the Mediterranean.",
+        "history": "This beach marks the transition between Punta Calera and the La Hita wetland.",
+        "observation": "Compare its coarser sand with the town beaches and look toward the wetland from the designated access.",
+        "question": "How do I avoid the regional park beach with the same name?",
+        "answer": "Choose the Los Alcázares listing on the Mar Menor shore."
       },
       "zh": {
         "title": "洛斯阿尔卡萨雷斯盐滩",
         "intro": "这片小海潟湖岸的沙滩靠近拉伊塔，沙粒比很多城镇岸段更粗。",
-        "walk": "地图上选洛斯阿尔卡萨雷斯，从岸边朝拉伊塔方向观察。同名的圣佩德罗盐滩在地中海一侧。"
+        "walk": "地图上选洛斯阿尔卡萨雷斯，从岸边朝拉伊塔方向观察。同名的圣佩德罗盐滩在地中海一侧。",
+        "history": "这处盐滩位于蓬塔卡莱拉与拉伊塔湿地之间，是城镇海滨向湿地过渡的一段。",
+        "observation": "从指定通道看较粗的沙地，再望向湿地。",
+        "question": "怎样避免导航到区域公园里的同名海滩？",
+        "answer": "地图选小海潟湖沿岸的洛斯阿尔卡萨雷斯一侧。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.757428,
+      "longitude": -0.82656
+    },
+    "address": "Punta Calera",
+    "additionalImage": "/nearby/playa-las-salinas-los-alcazares-2.jpg"
   },
   {
     "slug": "cerca/torre-del-rame",
@@ -550,18 +912,34 @@
       "es": {
         "title": "Torre del Rame",
         "intro": "La torre rural de finales del siglo XVI recuerda la defensa de las tierras cercanas frente a incursiones desde la costa.",
-        "walk": "Dirígete a Las Lomas del Rame y busca una vista exterior desde el acceso público para apreciar la torre y el paisaje de palmeras."
+        "walk": "Dirígete a Las Lomas del Rame y busca una vista exterior desde el acceso público para apreciar la torre y el paisaje de palmeras.",
+        "history": "La torre rural del siglo XVI formaba parte de la defensa del territorio frente a incursiones desde la costa.",
+        "observation": "Desde el acceso público, busca el perfil estrecho de la torre y su relación con el terreno abierto.",
+        "question": "¿Puedo contar con subir a la torre?",
+        "answer": "Planifica una visita exterior y consulta al municipio para actividades con acceso interior."
       },
       "en": {
         "title": "Torre del Rame",
         "intro": "The late-16th-century rural tower recalls the defence of nearby estates against raids from the coast.",
-        "walk": "Head to Las Lomas del Rame and find an exterior view from the public approach to take in the tower and palms together."
+        "walk": "Head to Las Lomas del Rame and find an exterior view from the public approach to take in the tower and palms together.",
+        "history": "The rural tower formed part of the area’s sixteenth-century defences against raids from the coast.",
+        "observation": "Look at the narrow silhouette and its relationship with open farmland from the public approach.",
+        "question": "Can I count on climbing the tower?",
+        "answer": "Plan on seeing the exterior and ask the municipality about any activities with interior access."
       },
       "zh": {
         "title": "拉梅防御塔",
         "intro": "这座十六世纪末的乡间塔楼，曾用于防御来自海岸的侵袭。",
-        "walk": "前往拉梅山丘，从公共通道找外景机位，把塔楼和周围棕榈纳入画面。"
+        "walk": "前往拉梅山丘，从公共通道找外景机位，把塔楼和周围棕榈纳入画面。",
+        "history": "这座十六世纪的乡间塔楼曾参与沿海防御体系。",
+        "observation": "从公共通道看塔楼窄高的轮廓，以及它与周围开阔乡野的关系。",
+        "question": "可以登塔吗？",
+        "answer": "按外观参观安排；如想进入，先查看市政部门的活动信息。"
       }
+    },
+    "geo": {
+      "latitude": 37.72756,
+      "longitude": -0.866755
     }
   },
   {
@@ -576,19 +954,36 @@
       "es": {
         "title": "Balneario La Encarnación",
         "intro": "La Encarnación funciona como alojamiento en un balneario de 1904, cuando los baños impulsaban el turismo junto al Mar Menor.",
-        "walk": "Entra por calle Condesa para orientarte y consulta en recepción el acceso a los espacios comunes, especialmente si viajas en grupo."
+        "walk": "Entra por calle Condesa para orientarte y consulta en recepción el acceso a los espacios comunes, especialmente si viajas en grupo.",
+        "history": "Este balneario de 1904 conserva la balconada que rodea la planta superior, un patio interior y antiguas bañeras de mármol.",
+        "observation": "Recorre el frente de la calle Condesa y busca el contraste entre el exterior histórico y su uso como alojamiento.",
+        "question": "¿Puedo pasar si no me alojo allí?",
+        "answer": "Pregunta en recepción por los espacios abiertos a visitantes y las condiciones para grupos."
       },
       "en": {
         "title": "La Encarnación Historic Bathing Hotel",
         "intro": "La Encarnación operates as a hotel in a bathing establishment dating to 1904, when bathing helped drive Mar Menor tourism.",
-        "walk": "Approach via Calle Condesa and ask reception about access to the common spaces, especially if travelling in a group."
+        "walk": "Approach via Calle Condesa and ask reception about access to the common spaces, especially if travelling in a group.",
+        "history": "The 1904 bathing hotel retains its wraparound upper balcony, inner courtyard and historic marble baths.",
+        "observation": "Walk along Calle Condesa and compare the historic exterior with its present use as accommodation.",
+        "question": "Can I visit without staying there?",
+        "answer": "Ask reception which areas are open to visitors and about any arrangements for groups."
       },
       "zh": {
         "title": "恩卡纳西翁历史浴场旅馆",
         "intro": "恩卡纳西翁仍经营住宿，建筑可追溯到 1904 年，见证小海浴场带动旅游的年代。",
-        "walk": "从孔德萨街到达后，向前台询问公共空间的参观方式。团体出行时尤其值得先联系。"
+        "walk": "从孔德萨街到达后，向前台询问公共空间的参观方式。团体出行时尤其值得先联系。",
+        "history": "1904 年建成的浴场酒店保留了环绕上层的阳台、内院和旧式大理石浴缸。",
+        "observation": "沿孔德萨街观察历史外观，体会旧浴场如何继续承担住宿功能。",
+        "question": "不住宿能进去参观吗？",
+        "answer": "到前台询问哪些区域对访客开放，团队来访宜提前联系。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.739147,
+      "longitude": -0.849287
+    },
+    "additionalImage": "/nearby/balneario-la-encarnacion-2.jpg"
   },
   {
     "slug": "cerca/museo-aeronautico-los-alcazares",
@@ -602,19 +997,36 @@
       "es": {
         "title": "Museo Aeronáutico Municipal",
         "intro": "Junto al antiguo aeródromo, las maquetas, fotografías y hélices ayudan a seguir la historia de la base aérea.",
-        "walk": "Empieza con las fotografías aéreas para situar el aeródromo y pasa luego a las hélices y maquetas para comparar escalas."
+        "walk": "Empieza con las fotografías aéreas para situar el aeródromo y pasa luego a las hélices y maquetas para comparar escalas.",
+        "history": "La colección sitúa a Los Alcázares en la historia de la aviación militar española y de su antiguo aeródromo.",
+        "observation": "Compara maquetas, fotografías y piezas como las hélices para pasar de la escala del avión a la del recinto.",
+        "question": "¿Qué hago si viajamos en grupo?",
+        "answer": "Contacta con el museo para concertar la visita y comprueba el horario de verano o invierno."
       },
       "en": {
         "title": "Los Alcázares Municipal Aviation Museum",
         "intro": "Models, photographs and propellers beside the former airfield trace the history of the air base.",
-        "walk": "Start with the aerial photographs to locate the airfield, then compare the scale of the models and propellers."
+        "walk": "Start with the aerial photographs to locate the airfield, then compare the scale of the models and propellers.",
+        "history": "The collection sets Los Alcázares in the history of Spanish military aviation and its historic airfield.",
+        "observation": "Compare models, photographs and pieces such as propellers to see both aircraft and airfield in context.",
+        "question": "What should we do if travelling as a group?",
+        "answer": "Contact the museum to arrange a group visit and check seasonal opening hours."
       },
       "zh": {
         "title": "洛斯阿尔卡萨雷斯航空博物馆",
         "intro": "旧机场旁的展馆借模型、照片和螺旋桨讲述当地空军基地的历史。",
-        "walk": "先看航拍照片定位旧机场，再看模型和螺旋桨，比较不同展品的尺度。"
+        "walk": "先看航拍照片定位旧机场，再看模型和螺旋桨，比较不同展品的尺度。",
+        "history": "展馆把洛斯阿尔卡萨雷斯的旧机场放回西班牙军用航空史中。",
+        "observation": "对照模型、照片和螺旋桨，分别了解飞机细部与机场原来的规模。",
+        "question": "团队到访怎样安排？",
+        "answer": "提前联系场馆预约，同时核对夏季或冬季开放时段。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.735265,
+      "longitude": -0.854846
+    },
+    "additionalImage": "/nearby/museo-aeronautico-los-alcazares-2.jpg"
   },
   {
     "slug": "cerca/balsas-romanas-de-los-diegos",
@@ -628,18 +1040,34 @@
       "es": {
         "title": "Balsas Romanas de Los Diegos",
         "intro": "En Los Narejos, los restos de las balsas documentan la actividad de un asentamiento romano junto al Mar Menor.",
-        "walk": "Busca el cruce de avenida de Europa y Radio Baliza Oscar y observa las estructuras desde el perímetro habilitado."
+        "walk": "Busca el cruce de avenida de Europa y Radio Baliza Oscar y observa las estructuras desde el perímetro habilitado.",
+        "history": "El lugar conserva vestigios de un asentamiento romano ocupado entre el siglo II a. C. y el III d. C. Las estructuras de las balsas forman parte de sus restos productivos.",
+        "observation": "Desde el perímetro aprecia la planta de las estructuras y cómo se repiten los bordes de los recintos.",
+        "question": "¿Qué hago si el yacimiento está vallado?",
+        "answer": "Observa desde el lado público y evita entrar en el recinto arqueológico."
       },
       "en": {
         "title": "Los Diegos Roman Basins",
         "intro": "In Los Narejos, the basin remains document activity at a Roman settlement by the Mar Menor.",
-        "walk": "Find the corner of Avenida de Europa and Radio Baliza Oscar and view the structures from the designated perimeter."
+        "walk": "Find the corner of Avenida de Europa and Radio Baliza Oscar and view the structures from the designated perimeter.",
+        "history": "The site preserves traces of Roman settlement from the second century BC to the third century AD. The basin structures are among its surviving working installations.",
+        "observation": "From the perimeter, trace the outline of the structures and notice the repeated basin walls.",
+        "question": "What if the site is fenced?",
+        "answer": "View it from the public side and stay out of the archaeological enclosure."
       },
       "zh": {
         "title": "洛斯迭戈斯罗马遗址",
         "intro": "洛斯纳雷霍斯的池状遗迹，记录了小海潟湖旁罗马聚落的活动。",
-        "walk": "找到欧洲大道与奥斯卡无线电信标大道的路口，从指定边界观察遗迹。"
+        "walk": "找到欧洲大道与奥斯卡无线电信标大道的路口，从指定边界观察遗迹。",
+        "history": "遗址保存了公元前二世纪至公元三世纪的罗马聚落遗存。现存池体是当时生产设施的一部分。",
+        "observation": "从外围观察各个池体的平面布局，留意反复出现的边墙。",
+        "question": "如果遗址有围栏，应该从哪里看？",
+        "answer": "用公共一侧的视角观察，留在考古围栏之外。"
       }
+    },
+    "geo": {
+      "latitude": 37.750979,
+      "longitude": -0.850099
     }
   },
   {
@@ -649,23 +1077,39 @@
     "kind": "outdoor",
     "source": "https://www.turismoregiondemurcia.es/es/monumento/monumento-al-actor-jose-sazatornil-6917/",
     "image": "/nearby/monumento-jose-sazatornil.jpg",
-    "address": "Paseo Carrión / Calle Cartagena",
+    "address": "Paseo Carrión, bajada de la calle Telégrafos",
     "copy": {
       "es": {
         "title": "Monumento al actor Jose Sazatornil",
         "intro": "La escultura de Saza recuerda al actor que pasó más de cincuenta veranos en Los Alcázares.",
-        "walk": "Localiza el cruce del paseo Carrión con calle Cartagena y mira el bronce desde dos ángulos antes de seguir la caminata junto a la laguna."
+        "walk": "Localiza el cruce del paseo Carrión con calle Telégrafos y mira el bronce desde dos ángulos antes de seguir la caminata junto a la laguna.",
+        "history": "Inaugurado en 2016, el bronce muestra a Saza con su sombrero, montado en la bicicleta con la que recorría Los Alcázares durante sus veraneos.",
+        "observation": "El encuadre desde el paseo permite mostrar la figura y su contexto de paseo cotidiano junto a la laguna.",
+        "question": "¿Dónde está el monumento con respecto a la playa?",
+        "answer": "Búscalo junto al paseo Carrión, a la altura de calle Telégrafos."
       },
       "en": {
         "title": "José Sazatornil Monument",
         "intro": "The Saza statue remembers the actor who spent more than fifty summers in Los Alcázares.",
-        "walk": "Find Paseo Carrión at Calle Cartagena, view the bronze from two angles, then continue along the lagoon."
+        "walk": "Find Paseo Carrión at Calle Telégrafos, view the bronze from two angles, then continue along the lagoon.",
+        "history": "Unveiled in 2016, the bronze shows Saza in his trademark hat, riding the bicycle he used to get around Los Alcázares during his summer stays.",
+        "observation": "Frame the figure from the promenade to put it in the context of everyday life along the lagoon.",
+        "question": "Where is the statue in relation to the beach?",
+        "answer": "Look on Paseo Carrión at the junction with Calle Telégrafos."
       },
       "zh": {
         "title": "何塞·萨萨托尼尔纪念像",
         "intro": "萨萨的雕像纪念这位曾在洛斯阿尔卡萨雷斯度过五十多个夏天的演员。",
-        "walk": "在卡里翁步道和卡塔赫纳街路口找到青铜像，换个方向观察后继续沿湖走。"
+        "walk": "在卡里翁步道和电报街（Calle Telégrafos）路口找到青铜像，换个方向观察后继续沿湖走。",
+        "history": "2016 年揭幕的青铜像里，萨萨戴着标志性的帽子、骑着自行车，重现他夏天在洛斯阿尔卡萨雷斯出行的样子。",
+        "observation": "从步道取景，把雕像与当地日常散步的潟湖岸线一起拍入画面。",
+        "question": "雕像在海滩的哪一侧？",
+        "answer": "沿卡里翁步道找与电报街（Calle Telégrafos）交汇的位置。"
       }
+    },
+    "geo": {
+      "latitude": 37.738732,
+      "longitude": -0.848388
     }
   },
   {
@@ -680,19 +1124,37 @@
       "es": {
         "title": "Playa del Estacio",
         "intro": "El Estacio es una larga playa de arena dorada en la cara mediterránea de La Manga, con accesos desde las urbanizaciones.",
-        "walk": "Desde la Gran Vía, elige un acceso público y deja que el oleaje visible desde la orilla decida si pasas el rato en la arena o en el agua."
+        "walk": "Desde la Gran Vía, elige un acceso público y deja que el oleaje visible desde la orilla decida si pasas el rato en la arena o en el agua.",
+        "history": "El Estacio permite leer La Manga como una barra litoral estrecha, con el Mediterráneo a un lado y la laguna al otro.",
+        "observation": "Desde una bajada pública, mira a lo largo de la franja de arena y observa la dirección del oleaje.",
+        "question": "¿En qué lado de La Manga está?",
+        "answer": "Selecciona el acceso mediterráneo desde Gran Vía."
       },
       "en": {
         "title": "El Estacio Beach",
         "intro": "El Estacio is a long golden beach on La Manga’s Mediterranean side, with access from the residential developments.",
-        "walk": "Choose a public access from Gran Vía and check the waves from shore before deciding between a walk and a swim."
+        "walk": "Choose a public access from Gran Vía and check the waves from shore before deciding between a walk and a swim.",
+        "history": "El Estacio shows La Manga as a narrow coastal strip, with the Mediterranean on one side and the lagoon on the other.",
+        "observation": "From a public approach, look down the length of the sand and watch the direction of the waves.",
+        "question": "Which side of La Manga is this beach on?",
+        "answer": "Pick the Mediterranean-side access from Gran Vía."
       },
       "zh": {
         "title": "埃斯塔西奥海滩",
         "intro": "埃斯塔西奥是拉曼加地中海侧的长条金色沙滩，可从沿岸住宅区进入。",
-        "walk": "从主干道选公共入口，先在岸上看浪况，再决定散步或下水。"
+        "walk": "从主干道选公共入口，先在岸上看浪况，再决定散步或下水。",
+        "history": "埃斯塔西奥所在的拉曼加是一道狭长沙洲，一侧是地中海，另一侧是小海潟湖。",
+        "observation": "从公共入口沿沙滩纵向看，也可观察浪从哪一侧推上岸。",
+        "question": "这处海滩在拉曼加哪一侧？",
+        "answer": "从主干道选择地中海一侧的公共入口。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.736726,
+      "longitude": -0.736079
+    },
+    "address": "Gran Vía de La Manga, lado Mediterráneo",
+    "additionalImage": "/nearby/playa-del-estacio-2.jpg"
   },
   {
     "slug": "cerca/ensenada-del-esparto",
@@ -706,19 +1168,37 @@
       "es": {
         "title": "Playa Ensenada del Esparto",
         "intro": "La ensenada forma un largo arco mediterráneo ante una zona residencial de La Manga y cuenta con paseo.",
-        "walk": "Busca el paseo desde la Gran Vía y mira primero a lo largo de la curva antes de bajar a la arena."
+        "walk": "Busca el paseo desde la Gran Vía y mira primero a lo largo de la curva antes de bajar a la arena.",
+        "history": "La ensenada conserva una curva litoral reconocible incluso donde el paseo y las viviendas llegan cerca de la arena.",
+        "observation": "Fotografía desde un extremo del arco para incluir la ribera, el paseo y el frente residencial.",
+        "question": "¿Qué ruta conviene si quiero evitar caminar por arena?",
+        "answer": "Sigue el paseo desde el acceso público y gira al llegar al tramo que mejor muestra la curva."
       },
       "en": {
         "title": "Ensenada del Esparto Beach",
         "intro": "This long Mediterranean bay curves in front of a residential part of La Manga and has a seafront promenade.",
-        "walk": "Find the promenade from Gran Vía and look along the full curve before stepping down onto the sand."
+        "walk": "Find the promenade from Gran Vía and look along the full curve before stepping down onto the sand.",
+        "history": "The bay keeps a distinct coastal curve even where houses and the promenade approach the sand.",
+        "observation": "Photograph from one end of the curve to include the shore, promenade and residential frontage.",
+        "question": "How can I visit without walking on sand?",
+        "answer": "Follow the promenade from a public entrance and turn around at a clear view of the bay."
       },
       "zh": {
         "title": "埃斯帕托湾海滩",
         "intro": "这处地中海长湾沿拉曼加住宅区弯出一道弧线，岸旁设有步道。",
-        "walk": "从主干道找到步道，下沙前先沿着湾岸看一遍弧线。"
+        "walk": "从主干道找到步道，下沙前先沿着湾岸看一遍弧线。",
+        "history": "即使住宅和步道已靠近沙地，埃斯帕托湾的弧形岸线仍然清楚。",
+        "observation": "从湾弧一端斜拍，把岸线、步道和住宅一并纳入。",
+        "question": "不走沙地怎么逛？",
+        "answer": "从公共入口上步道，走到能看清海湾弧线的位置折返。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.754829,
+      "longitude": -0.742098
+    },
+    "address": "Gran Vía de La Manga, lado Mediterráneo",
+    "additionalImage": "/nearby/ensenada-del-esparto-2.jpg"
   },
   {
     "slug": "cerca/playa-el-pudrimel",
@@ -732,19 +1212,37 @@
       "es": {
         "title": "Playa El Pudrimel",
         "intro": "El Pudrimel ofrece arena fina en la orilla mediterránea de La Manga, donde la ficha regional destaca la presencia de posidonia.",
-        "walk": "Llegando desde la Gran Vía, toma el acceso señalizado y observa la línea de arribazón sin retirar algas ni restos naturales."
+        "walk": "Llegando desde la Gran Vía, toma el acceso señalizado y observa la línea de arribazón sin retirar algas ni restos naturales.",
+        "history": "El Pudrimel forma parte de la ribera mediterránea de la barra de La Manga, donde la posidonia influye en el paisaje de la orilla.",
+        "observation": "Desde el acceso observa si las olas han depositado hojas en la arena y encuadra esa línea sin moverlas.",
+        "question": "¿Qué son las bandas de hojas que a veces aparecen en la playa?",
+        "answer": "Pueden ser restos naturales de posidonia; obsérvalos desde la orilla y déjalos donde están."
       },
       "en": {
         "title": "El Pudrimel Beach",
         "intro": "El Pudrimel has fine sand on La Manga’s Mediterranean side, where the regional visitor guide notes seagrass.",
-        "walk": "From Gran Vía take the signed access and look along the strandline, leaving seaweed and natural debris where it lies."
+        "walk": "From Gran Vía take the signed access and look along the strandline, leaving seaweed and natural debris where it lies.",
+        "history": "El Pudrimel lies on La Manga’s Mediterranean shore, where seagrass influences the strandline.",
+        "observation": "Look for leaves deposited by the waves from the access and photograph the line without moving anything.",
+        "question": "What are the bands of leaves sometimes found on the beach?",
+        "answer": "They can be natural seagrass deposits. Look from the shore and leave them in place."
       },
       "zh": {
         "title": "普德里梅尔海滩",
         "intro": "普德里梅尔位于拉曼加地中海一侧，有细沙，旅游资料也标出了附近的海草。",
-        "walk": "从主干道走标识入口，观察潮水留下的沉积带，把海草和自然残留留在原处。"
+        "walk": "从主干道走标识入口，观察潮水留下的沉积带，把海草和自然残留留在原处。",
+        "history": "普德里梅尔处在拉曼加的地中海侧，海草也参与塑造岸边景观。",
+        "observation": "从入口观察海浪留下的叶片沉积带，沿着它取景，别挪动残留物。",
+        "question": "沙滩上有时会出现一条叶片带，是什么？",
+        "answer": "可能是海草自然沉积，从岸边观察，留在原处即可。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.768567,
+      "longitude": -0.746246
+    },
+    "address": "Gran Vía de La Manga, lado Mediterráneo",
+    "additionalImage": "/nearby/playa-el-pudrimel-2.jpg"
   },
   {
     "slug": "cerca/playa-la-veneziola",
@@ -758,19 +1256,37 @@
       "es": {
         "title": "Playa La Veneziola",
         "intro": "Cerca del extremo norte de La Manga, La Veneziola mira al Mar Menor y tiene arena de grano grueso.",
-        "walk": "Desde la Gran Vía, escoge el acceso al lado de la laguna y mira el horizonte hacia las salinas; llega por carretera por La Manga."
+        "walk": "Desde la Gran Vía, escoge el acceso al lado de la laguna y mira el horizonte hacia las salinas; llega por carretera por La Manga.",
+        "history": "La Veneziola mira a la laguna desde el extremo norte de la barra de La Manga.",
+        "observation": "Desde la orilla mira hacia las salinas al otro lado del agua y compara el horizonte con la costa mediterránea de El Pudrimel.",
+        "question": "¿Se llega por carretera directamente desde las salinas?",
+        "answer": "Para llegar por tierra se entra en La Manga desde el sur y se sigue Gran Vía hacia el norte."
       },
       "en": {
         "title": "La Veneziola Beach",
         "intro": "Near La Manga’s northern tip, La Veneziola faces the Mar Menor and has coarse sand.",
-        "walk": "From Gran Vía, take the lagoon-side approach for views toward the salt flats. For road access, come through La Manga."
+        "walk": "From Gran Vía, take the lagoon-side approach for views toward the salt flats. For road access, come through La Manga.",
+        "history": "La Veneziola faces the lagoon from the northern end of the La Manga strip.",
+        "observation": "Look across the water toward the salt flats and compare the horizon with the Mediterranean shore at El Pudrimel.",
+        "question": "Can I drive straight here from the salt flats?",
+        "answer": "By road, enter La Manga from the south and follow Gran Vía north."
       },
       "zh": {
         "title": "韦内西奥拉海滩",
         "intro": "韦内西奥拉接近拉曼加北端，面朝小海潟湖，沙粒较粗。",
-        "walk": "从主干道往潟湖侧入口走，可望向盐田方向。驾车须经拉曼加进入。"
+        "walk": "从主干道往潟湖侧入口走，可望向盐田方向。驾车须经拉曼加进入。",
+        "history": "韦内西奥拉在拉曼加北端，面向潟湖。",
+        "observation": "从岸边望向水对面的盐田，再和普德里梅尔的地中海岸线作对照。",
+        "question": "能从盐田直接驾车过来吗？",
+        "answer": "陆路从拉曼加南端进入，沿主干道向北。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.771324,
+      "longitude": -0.750244
+    },
+    "address": "Gran Vía de La Manga, lado Mar Menor",
+    "additionalImage": "/nearby/playa-la-veneziola-2.jpg"
   },
   {
     "slug": "cerca/balneario-de-los-viudes",
@@ -784,19 +1300,36 @@
       "es": {
         "title": "Balneario de los Viudes",
         "intro": "El balneario de los Viudes recupera en el paseo Colón la forma de los antiguos baños sobre pilotes del Mar Menor.",
-        "walk": "Desde el paseo observa el acceso al balneario y su relación con el agua; fotografía el perfil desde tierra para que se vean los pilotes."
+        "walk": "Desde el paseo observa el acceso al balneario y su relación con el agua; fotografía el perfil desde tierra para que se vean los pilotes.",
+        "history": "Los Viudes recupera la forma de los balnearios sobre pilotes que fueron característicos del veraneo en el Mar Menor.",
+        "observation": "Desde tierra mira por debajo de la plataforma para entender cómo se apoya sobre el agua.",
+        "question": "¿Dónde se ve mejor la estructura completa?",
+        "answer": "Aléjate unos pasos por el paseo Colón y toma una vista lateral que incluya los pilotes."
       },
       "en": {
         "title": "Los Viudes Bathing Pavilion",
         "intro": "The Los Viudes pavilion restores the form of traditional Mar Menor bathing structures on piles along Paseo Colón.",
-        "walk": "From the promenade, look at how the pavilion meets the water. Photograph it from land to include the piles in the frame."
+        "walk": "From the promenade, look at how the pavilion meets the water. Photograph it from land to include the piles in the frame.",
+        "history": "Los Viudes revives the stilted bathing pavilions once characteristic of holidays on the Mar Menor.",
+        "observation": "Look beneath the deck from dry land to understand how it is supported over the water.",
+        "question": "Where can I see the whole structure?",
+        "answer": "Step back along Paseo Colón for a side view that includes the piles."
       },
       "zh": {
         "title": "比乌德斯传统浴场平台",
         "intro": "哥伦步道上的比乌德斯浴场，重现小海潟湖传统的架桩浴场样式。",
-        "walk": "从步道看浴场如何伸入水中，在岸上侧拍可把支撑桩带进画面。"
+        "walk": "从步道看浴场如何伸入水中，在岸上侧拍可把支撑桩带进画面。",
+        "history": "比乌德斯平台重现小海度假传统中的架桩浴场。",
+        "observation": "在岸上看平台下方，能明白它怎样支撑在水面上。",
+        "question": "从哪里能看全整个平台？",
+        "answer": "沿哥伦步道退开几步，找侧面视角，把支撑桩也留在画面里。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.80311,
+      "longitude": -0.799953
+    },
+    "additionalImage": "/nearby/balneario-de-los-viudes-2.jpg"
   },
   {
     "slug": "cerca/monumento-al-peregrino",
@@ -810,18 +1343,35 @@
       "es": {
         "title": "Monumento al Peregrino",
         "intro": "El Santiago peregrino de Juan José Quirós señala en la explanada Barnuevo el kilómetro cero de un itinerario jacobeo local.",
-        "walk": "Busca la marca en la piedra bajo el bronce antes de recorrer la explanada hacia la iglesia de Santiago Apóstol."
+        "walk": "Busca la marca en la piedra bajo el bronce antes de recorrer la explanada hacia la iglesia de Santiago Apóstol.",
+        "history": "La obra de Juan José Quirós señala el kilómetro cero de un itinerario jacobeo local.",
+        "observation": "Mira primero la inscripción al pie y después la figura, antes de caminar hacia la iglesia de Santiago.",
+        "question": "¿Dónde empieza el recorrido señalado por la estatua?",
+        "answer": "El punto se reconoce en el pedestal de la explanada Barnuevo, junto al paseo."
       },
       "en": {
         "title": "Pilgrim Monument",
         "intro": "Juan José Quirós’s pilgrim figure marks kilometre zero of a local Camino route at Barnuevo square.",
-        "walk": "Find the mark on the stone beneath the bronze before crossing the square toward the Church of Santiago Apóstol."
+        "walk": "Find the mark on the stone beneath the bronze before crossing the square toward the Church of Santiago Apóstol.",
+        "history": "Juan José Quirós’s work marks kilometre zero of a local Camino itinerary.",
+        "observation": "Look at the inscription at the base and then at the figure before walking toward the Church of Saint James.",
+        "question": "Where does the route marked by the statue begin?",
+        "answer": "Look for the marker on its pedestal in Barnuevo square beside the promenade."
       },
       "zh": {
         "title": "朝圣者纪念像",
         "intro": "胡安·何塞·基罗斯创作的朝圣者像，标记了巴尔努埃沃广场圣雅各之路一条地方路线的零公里。",
-        "walk": "先看青铜像脚下石座的标记，再穿过广场走向圣雅各教堂。"
+        "walk": "先看青铜像脚下石座的标记，再穿过广场走向圣雅各教堂。",
+        "history": "胡安·何塞·基罗斯的作品标出一条地方朝圣路线的零公里。",
+        "observation": "先看底座标记，再看人物造型，随后可走向圣雅各教堂。",
+        "question": "雕像标出的路线从哪里起步？",
+        "answer": "找海滨步道旁巴尔努埃沃广场上的底座标识。"
       }
-    }
+    },
+    "geo": {
+      "latitude": 37.797622,
+      "longitude": -0.805118
+    },
+    "additionalImage": "/nearby/monumento-al-peregrino-2.jpg"
   }
 ]

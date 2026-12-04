@@ -36,7 +36,7 @@ function visitorContact(place: Place, locale: Locale) {
   };
 }
 
-export function PlaceFacts({ place, locale }: { place: Place; locale: Locale }) {
+export function PlaceFacts({ place, locale, withContact = true }: { place: Place; locale: Locale; withContact?: boolean }) {
   const labels = placeLabels[locale];
   const { address, map } = placeLocation(place);
   const { access } = placeVisit(place, locale);
@@ -45,10 +45,10 @@ export function PlaceFacts({ place, locale }: { place: Place; locale: Locale }) 
     <section className="my-8 rounded-xl border p-5 sm:p-6" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
       <h2 className="mb-4 text-2xl font-semibold">{labels.basics}</h2>
       <dl className="grid gap-4 sm:grid-cols-2">
-        <div>
+        {withContact && <div>
           <dt className="font-semibold">{labels.management}</dt>
           <dd><a className="underline" href={contact.href}>{contact.label}</a></dd>
-        </div>
+        </div>}
         <div>
           <dt className="font-semibold">{labels.address}</dt>
           <dd><a className="underline" href={map}>{address}</a></dd>
@@ -70,11 +70,19 @@ export function PlaceFacts({ place, locale }: { place: Place; locale: Locale }) 
 }
 
 export function PlacePhoto({ place, locale, title }: { place: Place; locale: Locale; title: string }) {
+  const secondView = { es: 'Otra vista de', en: 'Another view of', zh: '另一角度' }[locale];
+  const secondAlt = locale === 'zh' ? `${title} · ${secondView}` : `${secondView} ${title}`;
   return (
     <figure className="mt-6">
+      <div className={place.additionalImage ? 'grid gap-3 sm:grid-cols-2' : undefined}>
       {/* These are locally stored, pre-sized JPEGs from the individual tourism listings. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className="aspect-[16/9] w-full rounded-xl object-cover" src={place.image} alt={title} />
+      {place.additionalImage && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img className="aspect-[16/9] w-full rounded-xl object-cover" src={place.additionalImage} alt={secondAlt} loading="lazy" />
+      )}
+      </div>
       <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
         <a href={place.source} className="underline">{placeLabels[locale].gallery}</a>
       </figcaption>
@@ -82,7 +90,7 @@ export function PlacePhoto({ place, locale, title }: { place: Place; locale: Loc
   );
 }
 
-export function PlaceLinks({ place, locale }: { place: Place; locale: Locale }) {
+export function PlaceLinks({ place, locale, mapLabel }: { place: Place; locale: Locale; mapLabel?: string }) {
   const labels = placeLabels[locale];
   const { address, map } = placeLocation(place);
   return (
@@ -91,7 +99,7 @@ export function PlaceLinks({ place, locale }: { place: Place; locale: Locale }) 
         <h2 className="text-xl font-semibold">{labels.travel}</h2>
         <p className="my-2">{address}</p>
         <p className="my-2">{placeTravel(place, locale).directions}</p>
-        <a href={map} className="underline">{labels.map}</a>
+        <a href={map} className="underline">{mapLabel ?? labels.map}</a>
       </section>
       <section>
         <h2 className="text-xl font-semibold">{labels.reviews}</h2>
