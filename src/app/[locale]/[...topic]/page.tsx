@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import { routing, type Locale } from '@/i18n/routing';
 import { SITE_URL } from '@/config/site';
-import { TOPICS, getTopic, topicLocales } from '@/data/topics';
+import { getTopic, topicLocales, topicSlugsForLocale } from '@/data/topics';
 import { nearbyPlaces, topicPlaces } from '@/data/places';
 import { placeLabels } from '@/data/place-labels';
 import TopicPage from '@/components/TopicPage';
@@ -11,17 +11,11 @@ import { NearbyDetail, NearbyIndex } from '@/components/NearbyPage';
 
 type Params = { locale: Locale; topic: string[] };
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return [
-    ...TOPICS.flatMap(({ slug, content }) =>
-      Object.keys(content).map((locale) => ({ locale, topic: slug.split('/') })),
-    ),
-    ...routing.locales.flatMap((locale) =>
-      ['cerca', ...nearbyPlaces.map(({ slug }) => slug)].map((slug) => ({ locale, topic: slug.split('/') })),
-    ),
-  ];
+export function generateStaticParams({ params }: { params: { locale: string } }) {
+  const locale = routing.locales.find((candidate) => candidate === params.locale);
+  if (!locale) return [];
+  return ['cerca', ...topicSlugsForLocale(locale), ...nearbyPlaces.map(({ slug }) => slug)]
+    .map((slug) => ({ topic: slug.split('/') }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
